@@ -1152,7 +1152,7 @@
       { level: 'A2', category: 'Wortbildung', prompt: 'Welcher Artikel passt? ___ Mädchen', options: ['der', 'die', 'das', 'den'], answer: 2, exp: 'All diminutives ending in -chen or -lein are always neuter (das).' },
       { level: 'A2', category: 'Wortbildung', prompt: 'Welcher Artikel passt? ___ Lehrer', options: ['der', 'die', 'das', 'den'], answer: 0, exp: 'Male agent nouns ending in -er are masculine (der).' },
       { level: 'A2', category: 'Wortbildung', prompt: 'Das Licht ist noch an. Mach es bitte ___!', options: ['auf', 'aus', 'zu', 'an'], answer: 1, exp: '"ausmachen" means to turn off (opposite of anmachen).' },
-      { level: 'A2', category: 'Wortbildung', prompt: 'Ich bin ___ , dass wir morgen fahren.', options: ['dafür', 'darauf', 'daran', 'damit'], answer: 0, exp: '"dafür sein" means to be in favor of something (opposite: dagegen sein).' },
+      { level: 'A2', category: 'Wortbildung', prompt: 'Ich bin ___ , dass wir morgen fahren. (in favor of)', options: ['dafür', 'darauf', 'daran', 'damit'], answer: 0, exp: '"dafür sein" means to be in favor of something (opposite: dagegen sein).' },
 
       // --- B1 VERBEN (Chapters 49–62) ---
       { level: 'B1', category: 'Verben', prompt: 'Wenn ich mehr Geld ___, ___ ich dich besuchen.', options: ['habe ... würde', 'hätte ... würde', 'hätte ... werde', 'hatte ... würde'], answer: 1, exp: 'Unreal conditions use Konjunktiv II ("hätte" + "würde ... besuchen").' },
@@ -1162,7 +1162,7 @@
       { level: 'B1', category: 'Verben', prompt: 'Das Auto ___ gerade repariert.', options: ['hat', 'wird', 'wurde', 'ist'], answer: 1, exp: 'Present passive (Passiv Präsens) uses "wird/werden" + Partizip II.' },
       { level: 'B1', category: 'Verben', prompt: 'Die Aufgabe muss heute erledigt ___.', options: ['sein', 'haben', 'werden', 'wurde'], answer: 2, exp: 'Passive with modal verb: Modal + Partizip II + "werden" at the end.' },
       { level: 'B1', category: 'Verben', prompt: 'Er lässt sein Fahrrad ___.', options: ['repariert', 'reparieren', 'zu reparieren', 'reparierend'], answer: 1, exp: '"lassen" takes an infinitive without "zu" at the end of the clause.' },
-      { level: 'B1', category: 'Verben', prompt: '___ du mir bitte helfen? (höflich, Konj. II)', options: ['Kannst', 'Könntest', 'Konntest', 'Würdest'], answer: 1, exp: '"Könntest" is the polite Konjunktiv II form of können.' },
+      { level: 'B1', category: 'Verben', prompt: '___ du mir bitte helfen? (können, höflich, Konj. II)', options: ['Kannst', 'Könntest', 'Konntest', 'Konnte'], answer: 1, exp: '"Könntest" is the polite Konjunktiv II form of können.' },
       { level: 'B1', category: 'Verben', prompt: 'Morgen ___ es sicher regnen. (Futur I)', options: ['wird', 'werden', 'wurde', 'ist'], answer: 0, exp: 'Futur I uses "werden" + infinitive: es wird regnen.' },
       { level: 'B1', category: 'Verben', prompt: 'Das Bild ___ an der Wand. (Wo?)', options: ['hängt', 'legt', 'stellt', 'setzt'], answer: 0, exp: '"hängen" (irreg., Wo?) is the positional verb for hanging.' },
       { level: 'B1', category: 'Verben', prompt: 'Ich warte ___ den Bus.', options: ['für', 'auf', 'über', 'an'], answer: 1, exp: 'Fixed verb + preposition: warten auf + Akkusativ.' },
@@ -1201,7 +1201,7 @@
       { level: 'B1', category: 'Präpositionen', prompt: '___ des Regens gehen wir spazieren.', options: ['Mit', 'Trotz', 'Für', 'Bei'], answer: 1, exp: 'The preposition "trotz" (despite) takes the Genitiv case.' },
       { level: 'B1', category: 'Präpositionen', prompt: '___ wartest du? — Auf den Bus.', options: ['Auf wen', 'Worauf', 'Darauf', 'Womit'], answer: 1, exp: 'For questions about things with preposition "auf", use "wo(r) + auf" → Worauf.' },
       { level: 'B1', category: 'Präpositionen', prompt: '___ des Staus kamen wir zu spät.', options: ['Wegen', 'Mit', 'Seit', 'Nach'], answer: 0, exp: '"wegen" (because of) takes the Genitiv case: wegen des Staus.' },
-      { level: 'B1', category: 'Präpositionen', prompt: '___ einer Woche muss das Projekt fertig sein.', options: ['Trotz', 'Innerhalb', 'Wegen', 'Mit'], answer: 1, exp: '"innerhalb" (within) takes the Genitiv case.' },
+      { level: 'B1', category: 'Präpositionen', prompt: '___ einer Woche muss das Projekt fertig sein. (within)', options: ['Trotz', 'Innerhalb', 'Wegen', 'Mit'], answer: 1, exp: '"innerhalb" (within) takes the Genitiv case.' },
       { level: 'B1', category: 'Präpositionen', prompt: '___ denkst du? — An meine Freundin.', options: ['Woran', 'An wen', 'Daran', 'Wen'], answer: 1, exp: 'Never use "wo-" for people; use preposition + wen/wem → An wen?' },
 
       // --- B1 ADJEKTIVE (Chapters 79–80) ---
@@ -1214,16 +1214,16 @@
       { level: 'A2', category: 'Verben', prompt: 'Wir sind gestern früh ___. (einschlafen)', options: ['eingeschlafen', 'geinschlafen', 'eingeschlaft', 'geschlafen'], answer: 0, exp: '"einschlafen" is separable and shows a state change, so Perfekt is "ist eingeschlafen".' },
       { level: 'A2', category: 'Verben', prompt: 'Er ___ mir gestern ein Foto ___. (schicken)', options: ['hat ... geschickt', 'ist ... geschickt', 'hat ... schicken', 'ist ... schickte'], answer: 0, exp: '"schicken" is transitive and regular: hat geschickt.' },
       { level: 'A2', category: 'Verben', prompt: 'Ich habe den ganzen Abend ___. (telefonieren)', options: ['getelefoniert', 'telefoniert', 'telefonieren', 'telefonierten'], answer: 1, exp: 'Verbs ending in -ieren never take ge- in Partizip II.' },
-      { level: 'A2', category: 'Verben', prompt: 'Du ___ mir früher oft ___. (helfen)', options: ['hast ... geholfen', 'bist ... geholfen', 'hast ... gehelft', 'bist ... geholfen'], answer: 0, exp: '"helfen" takes "haben" and its irregular Partizip II is "geholfen".' },
+      { level: 'A2', category: 'Verben', prompt: 'Du ___ mir früher oft ___. (helfen)', options: ['hast ... geholfen', 'bist ... geholfen', 'hast ... gehelft', 'warst ... geholfen'], answer: 0, exp: '"helfen" takes "haben" and its irregular Partizip II is "geholfen".' },
       { level: 'A2', category: 'Verben', prompt: 'Wir ___ am Wochenende zu Hause ___. (bleiben)', options: ['haben ... geblieben', 'sind ... geblieben', 'haben ... gebleibt', 'sind ... gebleibt'], answer: 1, exp: '"bleiben" always forms Perfekt with "sein": ist geblieben.' },
       { level: 'A2', category: 'Verben', prompt: 'Früher ___ ich keinen Kaffee trinken. (dürfen)', options: ['durfte', 'dürfte', 'darf', 'habe gedurft'], answer: 0, exp: 'Präteritum of "dürfen" drops the umlaut: ich durfte.' },
       { level: 'A2', category: 'Verben', prompt: 'Sie ___ sich gestern eine neue Jacke ___. (kaufen, Dativ)', options: ['hat ... gekauft', 'ist ... gekauft', 'hat ... kaufen', 'war ... gekauft'], answer: 0, exp: 'Reflexive verbs always form Perfekt with "haben", never "sein".' },
-      { level: 'A2', category: 'Präpositionen', prompt: 'Ich stelle die Flasche ___ den Tisch. (Wohin?)', options: ['auf', 'in', 'unter', 'bei'], answer: 0, exp: '"auf den Tisch" = on top of the table (Wohin? + Akkusativ).' },
-      { level: 'A2', category: 'Präpositionen', prompt: 'Die Katze schläft ___ dem Sofa. (Wo?)', options: ['auf', 'in', 'unter', 'zwischen'], answer: 2, exp: 'Static location under something uses "unter + Dativ": unter dem Sofa.' },
-      { level: 'A2', category: 'Präpositionen', prompt: 'Wir sitzen ___ zwei Bäumen. (Wo?)', options: ['neben', 'hinter', 'zwischen', 'über'], answer: 2, exp: '"zwischen" means between two things (Wo? + Dativ plural).' },
-      { level: 'A2', category: 'Präpositionen', prompt: 'Ich gehe jetzt ___ Bahnhof. (zu + der)', options: ['zur', 'zum', 'beim', 'ins'], answer: 1, exp: '"der Bahnhof" is masculine: zu dem → zum Bahnhof.' },
+      { level: 'A2', category: 'Präpositionen', prompt: 'Ich stelle die Flasche ___ den Tisch. (Wohin? = on top of)', options: ['auf', 'in', 'unter', 'bei'], answer: 0, exp: '"auf den Tisch" = on top of the table (Wohin? + Akkusativ).' },
+      { level: 'A2', category: 'Präpositionen', prompt: 'Die Katze schläft ___ dem Sofa. (Wo? = under)', options: ['auf', 'in', 'unter', 'zwischen'], answer: 2, exp: 'Static location under something uses "unter + Dativ": unter dem Sofa.' },
+      { level: 'A2', category: 'Präpositionen', prompt: 'Wir sitzen ___ zwei Bäumen. (Wo? = between)', options: ['neben', 'hinter', 'zwischen', 'über'], answer: 2, exp: '"zwischen" means between two things (Wo? + Dativ plural).' },
+      { level: 'A2', category: 'Präpositionen', prompt: 'Ich gehe jetzt ___ Bahnhof. (zu + dem)', options: ['zur', 'zum', 'beim', 'ins'], answer: 1, exp: '"der Bahnhof" is masculine: zu dem → zum Bahnhof.' },
       { level: 'A2', category: 'Präpositionen', prompt: 'Er kommt gerade ___ Arbeit. (von + der)', options: ['vom', 'aus', 'von der', 'zu der'], answer: 2, exp: '"die Arbeit" is feminine: von der Arbeit.' },
-      { level: 'A2', category: 'Präpositionen', prompt: 'Das Auto fährt ___ die Mauer. (gegen)', options: ['gegen', 'durch', 'für', 'ohne'], answer: 0, exp: '"gegen" (against) is a FUDOG preposition taking Akkusativ.' },
+      { level: 'A2', category: 'Präpositionen', prompt: 'Das Auto fährt ___ die Mauer. (against)', options: ['gegen', 'durch', 'für', 'ohne'], answer: 0, exp: '"gegen" (against) is a FUDOG preposition taking Akkusativ.' },
       { level: 'A2', category: 'Nomen & Pronomen', prompt: 'Kannst du ___ das Buch geben? (ich)', options: ['ich', 'mich', 'mir', 'mein'], answer: 2, exp: 'The recipient (person) in "jemandem etwas geben" is always Dativ: mir.' },
       { level: 'A2', category: 'Nomen & Pronomen', prompt: 'Der Lehrer erklärt ___ Kindern die Regel.', options: ['die', 'der', 'dem', 'den'], answer: 3, exp: 'Dativ plural article is "den" (plus -n on the noun: den Kindern).' },
       { level: 'A2', category: 'Nomen & Pronomen', prompt: 'Wie schmeckt ___ der Kuchen? (du)', options: ['du', 'dich', 'dir', 'dein'], answer: 2, exp: '"schmecken" always takes Dativ: dir.' },
@@ -1240,7 +1240,7 @@
       { level: 'B1', category: 'Verben', prompt: 'Die E-Mail ___ sofort beantwortet werden.', options: ['kann', 'wird', 'wurde', 'ist'], answer: 0, exp: 'Modal passive: Modal (kann) + Partizip II + werden.' },
       { level: 'B1', category: 'Verben', prompt: 'Das Fenster ___ vom Wind zerbrochen.', options: ['wurde', 'hatte', 'ist', 'wird'], answer: 0, exp: 'Action in the past done to the window → Passiv Präteritum (wurde).' },
       { level: 'B1', category: 'Verben', prompt: 'Wenn ich du ___, ___ ich das nicht machen.', options: ['bin ... würde', 'wäre ... würde', 'wäre ... werde', 'war ... würde'], answer: 1, exp: 'Unreal advice uses Konjunktiv II: Wenn ich du wäre, würde ich...' },
-      { level: 'B1', category: 'Verben', prompt: 'Du ___ mehr schlafen, du siehst müde aus.', options: ['musst', 'solltest', 'wirst', 'darfst'], answer: 1, exp: 'Polite advice uses Konjunktiv II of sollen: du solltest.' },
+      { level: 'B1', category: 'Verben', prompt: 'Du ___ mehr schlafen, du siehst müde aus. (advice, Konj. II)', options: ['musst', 'solltest', 'wirst', 'darfst'], answer: 1, exp: 'Polite advice uses Konjunktiv II of sollen: du solltest.' },
       { level: 'B1', category: 'Verben', prompt: 'Ich ___ gern ein eigenes Haus. (haben, Konj. II)', options: ['habe', 'hatte', 'hätte', 'würde haben'], answer: 2, exp: 'Always use "hätte" directly instead of "würde haben".' },
       { level: 'B1', category: 'Verben', prompt: 'Nachdem sie das Buch gelesen ___, gab sie es mir zurück.', options: ['hat', 'hatte', 'war', 'ist'], answer: 1, exp: 'Earlier of two past actions uses Plusquamperfekt: hatte gelesen.' },
       { level: 'B1', category: 'Verben', prompt: 'Nachdem er angekommen ___, rief er uns an.', options: ['hatte', 'war', 'ist', 'wurde'], answer: 1, exp: '"ankommen" takes "sein", so Plusquamperfekt is "war angekommen".' },
@@ -1260,7 +1260,7 @@
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Ich habe ihn singen ___. (hören)', options: ['zu hören', 'hören', 'gehört', 'hörend'], answer: 1, exp: 'Perception verbs (hören, sehen) take an infinitive WITHOUT "zu".' },
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Ich spare Geld, ___ mir ein Auto zu kaufen.', options: ['damit', 'um', 'weil', 'ob'], answer: 1, exp: 'Same subject in both clauses (ich / ich) → "um ... zu + Infinitiv".' },
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Der Lehrer wiederholt den Satz, ___ die Schüler ihn verstehen.', options: ['um', 'damit', 'als', 'ob'], answer: 1, exp: 'Different subjects (der Lehrer / die Schüler) → "damit".' },
-      { level: 'B1', category: 'Sätze & Fragen', prompt: '___ er in Deutschland war, hat er viel Deutsch gelernt.', options: ['Wenn', 'Als', 'Wann', 'Während'], answer: 1, exp: 'Single period in the past → "als".' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: '___ er in Deutschland war, hat er viel Deutsch gelernt. (when, 1x past)', options: ['Wenn', 'Als', 'Wann', 'Obwohl'], answer: 1, exp: 'Single period in the past → "als".' },
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Immer ___ ich ihn sehe, lacht er.', options: ['als', 'wenn', 'wann', 'nachdem'], answer: 1, exp: 'Repeated events ("immer wenn") always use "wenn".' },
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Je früher wir losfahren, ___ früher sind wir da.', options: ['desto', 'als', 'wie', 'sondern'], answer: 0, exp: 'The proportional pair is "je ... desto" (or "umso").' },
       { level: 'B1', category: 'Nomen & Pronomen', prompt: 'Am Ende ___ Tages war ich sehr müde.', options: ['der', 'dem', 'den', 'des'], answer: 3, exp: 'Masculine singular Genitiv: des Tages.' },
@@ -1302,6 +1302,19 @@
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Das sind die Freunde, mit ___ ich in Urlaub fahre.', options: ['die', 'den', 'denen', 'deren'], answer: 2, exp: '"mit" takes Dativ, and the Dativ plural relative pronoun is "denen".' },
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Entweder wir gehen ins Kino ___ wir bleiben zu Hause.', options: ['noch', 'oder', 'sondern', 'als auch'], answer: 1, exp: 'The double connector pair is "entweder ... oder" (either ... or).' },
       { level: 'B1', category: 'Sätze & Fragen', prompt: 'Ich habe den Film nicht nur gesehen, ___ auch zweimal.', options: ['aber', 'sondern', 'oder', 'denn'], answer: 1, exp: 'Always pair "nicht nur" with "sondern auch".' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: 'Das Hotel war ___ sauber ___ ruhig, deshalb kommen wir wieder.', options: ['sowohl ... als auch', 'weder ... noch', 'entweder ... oder', 'je ... desto'], answer: 0, exp: '"sowohl ... als auch" means "both ... and" (positive addition).' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: 'Er hat ___ angerufen ___ eine Nachricht geschrieben.', options: ['sowohl ... als auch', 'weder ... noch', 'entweder ... oder', 'nicht nur ... sondern'], answer: 1, exp: '"weder ... noch" means "neither ... nor" (double negation).' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: '___ du bist pünktlich ___ wir fahren ohne dich los.', options: ['Weder ... noch', 'Sowohl ... als auch', 'Entweder ... oder', 'Je ... desto'], answer: 2, exp: '"entweder ... oder" expresses an exclusive choice ("either ... or").' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: '___ teurer das Restaurant ist, ___ kleiner sind die Portionen.', options: ['Je ... desto', 'Sowohl ... als auch', 'Weder ... noch', 'Entweder ... oder'], answer: 0, exp: '"je ... desto" pairs two comparatives ("the more expensive ..., the smaller ...").' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: 'Ich habe ___ Lust ___ Zeit für diese Party.', options: ['weder ... noch', 'sowohl ... oder', 'entweder ... noch', 'je ... desto'], answer: 0, exp: '"weder ... noch" negates both nouns ("neither desire nor time").' },
+      { level: 'A1', category: 'Sätze & Fragen', prompt: 'Wie fragt man höflich nach dem Befinden? — Wie ___ es Ihnen?', options: ['geht', 'macht', 'ist', 'hat'], answer: 0, exp: 'Daily phrase: "Wie geht es Ihnen?" (formal) / "Wie geht es dir?" (informal).' },
+      { level: 'A1', category: 'Sätze & Fragen', prompt: 'Nach dem Niesen sagt man im Alltag: ___!', options: ['Mahlzeit', 'Gesundheit', 'Vorsicht', 'Bescheid'], answer: 1, exp: 'Daily phrase: "Gesundheit!" is said after someone sneezes.' },
+      { level: 'A2', category: 'Sätze & Fragen', prompt: 'Vor dem Essen wünscht man sich: Guten ___!', options: ['Appetit', 'Abend', 'Erfolg', 'Bescheid'], answer: 0, exp: 'Daily phrase: "Guten Appetit!" means "Enjoy your meal!".' },
+      { type: 'mcq', level: 'A2', category: 'Sätze & Fragen', prompt: 'Wenn man etwas nicht verstanden hat: Könnten Sie das bitte ___?', options: ['wiederholen', 'vergessen', 'verlassen', 'aufhören'], answer: 0, exp: 'Daily phrase: "Könnten Sie das bitte wiederholen?" (Could you please repeat that?).' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: 'Sag mir bitte ___, wenn du zu Hause ankommst.', options: ['Bescheid', 'Appetit', 'Ruhe', 'Spaß'], answer: 0, exp: 'Useful daily phrase: "Bescheid sagen" = to let someone know / give a heads-up.' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: 'Ich habe ___ Ahnung, wo mein Schlüssel liegt.', options: ['keine', 'nicht', 'kein', 'nie'], answer: 0, exp: 'Useful daily phrase: "Ich habe keine Ahnung" = I have no idea.' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: 'Das macht ___! (no problem / never mind)', options: ['nichts', 'keine', 'alles', 'etwas'], answer: 0, exp: 'Useful daily phrase: "Das macht nichts!" = That doesn\'t matter / No problem.' },
+      { level: 'B1', category: 'Sätze & Fragen', prompt: 'Es ___ sich nicht, dafür so viel Geld auszugeben.', options: ['lohnt', 'macht', 'gibt', 'hat'], answer: 0, exp: 'Useful daily phrase: "sich lohnen" = to be worth it.' },
       { level: 'B1', category: 'Nomen & Pronomen', prompt: 'Das Auto ___ Vaters steht in der Garage.', options: ['mein', 'meines', 'meinem', 'meinen'], answer: 1, exp: 'Masculine singular Genitiv possessive is "meines" (+ -s on Vater → Vaters).' },
       { level: 'B1', category: 'Nomen & Pronomen', prompt: 'Ich habe nichts ___ gefunden. (neu)', options: ['neu', 'Neue', 'Neues', 'Neuen'], answer: 2, exp: 'After "nichts", nominalized adjectives are capitalized and take "-es": nichts Neues.' },
       { level: 'B1', category: 'Nomen & Pronomen', prompt: 'Das ist die Meinung der ___. (die Experten, Plural)', options: ['Experte', 'Experten', 'Expertes', 'Expert'], answer: 1, exp: 'Plural Genitiv of n-Deklination noun "der Experte" is "der Experten".' },
@@ -1333,7 +1346,7 @@
         examples: 'Examples',
         quickTip: 'Quick Tip:',
         quizSetupTitle: 'Quick Grammar Drill',
-        quizSetupDesc: 'Shuffled multiple-choice questions with instant 1-sentence rule explanations.',
+        quizSetupDesc: 'Practice with MCQ, Typing, Word Order, and Find Error drills—ordered Easy → Hard or shuffled, with instant bilingual explanations.',
         bestAccuracy: 'Best Accuracy',
         levelLabel: 'Level',
         categoryLabel: 'Category (Multi-select)',
@@ -1757,6 +1770,19 @@
       '"mit" حالت Dativ می‌گیرد و ضمیر موصولی Dativ جمع برابر با "denen" است.',
       'جفت حرف ربط برابر با "entweder ... oder" (یا ... یا ...) است.',
       'همیشه "nicht nur" را با "sondern auch" جفت کنید.',
+      'حرف ربط دوتایی "sowohl ... als auch" یعنی «هم ... و هم ...» (اضافه مثبت).',
+      'حرف ربط دوتایی "weder ... noch" یعنی «نه ... و نه ...» (منفی دوتایی).',
+      'حرف ربط دوتایی "entweder ... oder" بیانگر انتخاب بین دو گزینه است («یا ... یا ...»).',
+      'ساختار "je ... desto" دو صفت تفضیلی را به هم وصل می‌کند («هر چه گران‌تر ... کوچک‌تر»).',
+      'حرف ربط "weder ... noch" هر دو اسم را منفی می‌کند («نه حوصله و نه وقت»).',
+      'عبارت روزمره: "Wie geht es Ihnen?" (حالتان چطور است؟ - محترمانه).',
+      'عبارت روزمره: بعد از عطسه کردن در آلمانی می‌گویند "Gesundheit!" (عافیت باشد!).',
+      'عبارت روزمره: قبل از غذا می‌گویند "Guten Appetit!" (نوش جان!).',
+      'عبارت روزمره: "Könnten Sie das bitte wiederholen?" (ممکن است لطفاً تکرار کنید؟).',
+      'عبارت روزمره و کاربردی: "Bescheid sagen" یعنی خبر دادن / اطلاع دادن.',
+      'عبارت روزمره: "Ich habe keine Ahnung" یعنی هیچ ایده‌ای ندارم / خبر ندارم.',
+      'عبارت روزمره: "Das macht nichts!" یعنی اشکالی نداره / مهم نیست.',
+      'عبارت روزمره: "sich lohnen" یعنی ارزشش را داشتن.',
       'صفت ملکی مذکر مفرد Genitiv برابر با "meines" است (+ -s روی Vater → Vaters).',
       'بعد از "nichts"، صفت اسمی‌شده با حرف بزرگ نوشته شده و "-es" می‌گیرد: nichts Neues.',
       'حالت Genitiv جمع اسم "der Experte" (جزو N-Deklination) برابر با "der Experten" است.',
@@ -2737,18 +2763,18 @@
 
       // --- +50 TARGET EXPANSION: MORE WORD ORDER (Satzbau) ---
       { type: 'order', level: 'A1', category: 'Sätze & Fragen', prompt: 'Build the Yes/No question:', words: ['Kommst', 'du', 'heute', 'Abend', 'mit?'], answer: 'Kommst du heute Abend mit?', exp: 'In Yes/No questions, the conjugated verb is Pos 1.', expFa: 'در سوالات بله/خیر فعل صرف‌شده در جایگاه ۱ است.' },
-      { type: 'order', level: 'A1', category: 'Verben', prompt: 'Build the polite imperative:', words: ['Sprechen', 'Sie', 'bitte', 'etwas', 'langsamer!'], answer: 'Sprechen Sie bitte etwas langsamer!', exp: 'Formal imperative uses Verb + Sie in Pos 1–2.', expFa: 'امر محترمانه با فعل + Sie شروع می‌شود.' },
-      { type: 'order', level: 'A1', category: 'Nomen & Pronomen', prompt: 'Build the sentence with "kein":', words: ['Ich', 'habe', 'leider', 'keine', 'Zeit'], answer: 'Ich habe leider keine Zeit', exp: 'Negate "Zeit" (zero article) with "keine".', expFa: 'اسم "Zeit" را با "keine" منفی کنید.' },
+      { type: 'order', level: 'A1', category: 'Verben', prompt: 'Build the daily phrase (polite request):', words: ['Ich', 'hätte', 'gern', 'einen', 'Kaffee'], answer: 'Ich hätte gern einen Kaffee', exp: 'Polite ordering phrase: "Ich hätte gern ..." (I would like ...).', expFa: 'عبارت روزمره سفارش دادن: "Ich hätte gern ..." (یک قهوه لطفاً).' },
+      { type: 'order', level: 'A1', category: 'Sätze & Fragen', prompt: 'Build the daily phrase (asking the price):', words: ['Wie', 'viel', 'kostet', 'das', 'zusammen?'], answer: 'Wie viel kostet das zusammen?', exp: 'Essential shopping phrase: "Wie viel kostet das zusammen?".', expFa: 'عبارت ضروری خرید: "Wie viel kostet das zusammen?" (روی هم چقدر می‌شود؟).' },
       { type: 'order', level: 'A2', category: 'Verben', prompt: 'Build the modal past sentence:', words: ['Letztes', 'Jahr', 'konnte', 'ich', 'nicht', 'schwimmen'], answer: 'Letztes Jahr konnte ich nicht schwimmen', exp: 'Modal verb "konnte" in Pos 2, infinitive at the end.', expFa: 'فعل وجهی "konnte" در جایگاه ۲ و مصدر در انتها.' },
-      { type: 'order', level: 'A2', category: 'Verben', prompt: 'Build the Perfekt sentence (separable):', words: ['Er', 'hat', 'heute', 'im', 'Supermarkt', 'eingekauft'], answer: 'Er hat heute im Supermarkt eingekauft', exp: 'Partizip II "eingekauft" sits at the very end.', expFa: 'شکل "eingekauft" در انتهای جمله می‌آید.' },
-      { type: 'order', level: 'A2', category: 'Sätze & Fragen', prompt: 'Build the "denn" sentence (Pos 0):', words: ['Ich', 'bleibe', 'hier,', 'denn', 'ich', 'bin', 'müde'], answer: 'Ich bleibe hier, denn ich bin müde', exp: '"denn" does not change normal word order.', expFa: '"denn" ترتیب عادی جمله را عوض نمی‌کند.' },
-      { type: 'order', level: 'A2', category: 'Sätze & Fragen', prompt: 'Build the "sonst" sentence (Pos 1):', words: ['Beeil', 'dich,', 'sonst', 'verpasst', 'du', 'den', 'Bus!'], answer: 'Beeil dich, sonst verpasst du den Bus!', exp: '"sonst" inverts verb and subject.', expFa: '"sonst" فعل و فاعل را جابه‌جا می‌کند.' },
-      { type: 'order', level: 'A2', category: 'Präpositionen', prompt: 'Build the "seit" sentence:', words: ['Sie', 'wohnt', 'seit', 'zwei', 'Jahren', 'in', 'Köln'], answer: 'Sie wohnt seit zwei Jahren in Köln', exp: '"seit" takes Dativ plural: seit zwei Jahren.', expFa: '"seit" حالت Dativ جمع می‌گیرد.' },
+      { type: 'order', level: 'A2', category: 'Verben', prompt: 'Build the daily phrase (apologizing for being late):', words: ['Es', 'tut', 'mir', 'leid,', 'ich', 'bin', 'spät'], answer: 'Es tut mir leid, ich bin spät', exp: 'Useful daily phrase: "Es tut mir leid" (I\'m sorry).', expFa: 'عبارت روزمره: "Es tut mir leid" (متأسفم).' },
+      { type: 'order', level: 'A2', category: 'Sätze & Fragen', prompt: 'Build the daily phrase (asking to repeat):', words: ['Können', 'Sie', 'das', 'bitte', 'wiederholen?'], answer: 'Können Sie das bitte wiederholen?', exp: 'Useful daily phrase for polite clarification.', expFa: 'عبارت روزمره برای درخواست تکرار محترمانه.' },
+      { type: 'order', level: 'A2', category: 'Sätze & Fragen', prompt: 'Build the "einerseits ... andererseits" connector sentence:', words: ['Einerseits', 'ist', 'es', 'teuer,', 'andererseits', 'gut'], answer: 'Einerseits ist es teuer, andererseits gut', exp: 'Two-part connector: "einerseits ... andererseits" (on the one hand ... on the other hand).', expFa: 'حرف ربط دوتایی: "einerseits ... andererseits" (از یک طرف ... از طرف دیگر).' },
+      { type: 'order', level: 'A2', category: 'Präpositionen', prompt: 'Build the "zwar ... aber" connector sentence:', words: ['Er', 'ist', 'zwar', 'müde,', 'aber', 'er', 'kommt'], answer: 'Er ist zwar müde, aber er kommt', exp: 'Two-part connector: "zwar ... aber" (admittedly/true ... but).', expFa: 'حرف ربط دوتایی: "zwar ... aber" (درست است که ... اما).' },
       { type: 'order', level: 'A2', category: 'Adjektive', prompt: 'Build the comparative sentence:', words: ['Ein', 'Zug', 'ist', 'schneller', 'als', 'ein', 'Fahrrad'], answer: 'Ein Zug ist schneller als ein Fahrrad', exp: 'Always pair comparatives with "als".', expFa: 'همیشه صفت تفضیلی را با "als" به کار ببرید.' },
-      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the passive present sentence:', words: ['Hier', 'wird', 'nur', 'Deutsch', 'gesprochen'], answer: 'Hier wird nur Deutsch gesprochen', exp: 'Passiv Präsens: wird + Partizip II at the end.', expFa: 'مجهول حال: wird + Partizip II در انتها.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "entweder ... oder" connector sentence:', words: ['Entweder', 'wir', 'gehen', 'oder', 'wir', 'bleiben'], answer: 'Entweder wir gehen oder wir bleiben', exp: 'Two-part connector: "entweder ... oder" (either ... or).', expFa: 'حرف ربط دوتایی: "entweder ... oder" (یا ... یا ...).' },
       { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the passive past sentence:', words: ['Das', 'Haus', 'wurde', '1995', 'gebaut'], answer: 'Das Haus wurde 1995 gebaut', exp: 'Passiv Präteritum: wurde + Partizip II at the end.', expFa: 'مجهول گذشته: wurde + Partizip II در انتها.' },
-      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the Futur I sentence:', words: ['Morgen', 'wird', 'es', 'sicher', 'regnen'], answer: 'Morgen wird es sicher regnen', exp: 'Futur I: wird in Pos 2, infinitive at the end.', expFa: 'آینده (Futur I): wird در جایگاه ۲ و مصدر در انتها.' },
-      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "als" sentence (1x past):', words: ['Als', 'ich', '10', 'war,', 'lernte', 'ich', 'schwimmen'], answer: 'Als ich 10 war, lernte ich schwimmen', exp: '"Als" kicks "war" to the end; main clause starts with "lernte".', expFa: '"Als" فعل را به انتها می‌فرستد و جمله اصلی با "lernte" شروع می‌شود.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the daily phrase ("Bescheid sagen"):', words: ['Ich', 'sage', 'dir', 'morgen', 'früh', 'Bescheid'], answer: 'Ich sage dir morgen früh Bescheid', exp: 'Daily phrase: "jemandem Bescheid sagen" = to let someone know.', expFa: 'عبارت روزمره: "Bescheid sagen" یعنی اطلاع دادن / خبر دادن.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "umso ... je" / daily phrase ("Das macht nichts"):', words: ['Das', 'macht', 'überhaupt', 'nichts,', 'kein', 'Problem'], answer: 'Das macht überhaupt nichts, kein Problem', exp: 'Common reassurance phrase: "Das macht überhaupt nichts" (No problem at all).', expFa: 'عبارت روزمره: "Das macht überhaupt nichts" (اصلاً مشکلی نیست).' },
       { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "während" sentence:', words: ['Während', 'ich', 'koche,', 'hört', 'er', 'Musik'], answer: 'Während ich koche, hört er Musik', exp: 'Simultaneous actions with "während" + verb at end.', expFa: 'اعمال هم‌زمان با "während" و فعل در انتها.' },
       { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "sowohl ... als auch" sentence:', words: ['Sie', 'spricht', 'sowohl', 'Deutsch', 'als', 'auch', 'Englisch'], answer: 'Sie spricht sowohl Deutsch als auch Englisch', exp: '"sowohl ... als auch" means "both ... and".', expFa: '"sowohl ... als auch" یعنی «هم ... و هم ...».' },
       { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "anstatt ... zu" sentence:', words: ['Anstatt', 'zu', 'lernen,', 'spielt', 'er', 'Handy'], answer: 'Anstatt zu lernen, spielt er Handy', exp: '"Anstatt ... zu" occupies Pos 1, followed by "spielt".', expFa: '"Anstatt ... zu" جایگاه ۱ را می‌گیرد.' },
@@ -2760,668 +2786,913 @@
       // --- +50 TARGET EXPANSION: MORE ERROR SPOTTING (Fehler finden) ---
       { type: 'error', level: 'A1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'aufstehe', 'jeden', 'Tag', 'um', '7', 'Uhr.'], wrongIndex: 1, fix: 'stehe ... auf', exp: 'Separable verbs split in main clauses.', expFa: 'افعال جداشدنی در جمله اصلی جدا می‌شوند.' },
       { type: 'error', level: 'A1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Du', 'lesest', 'gern', 'die', 'Zeitung.'], wrongIndex: 1, fix: 'liest', exp: '"lesen" changes e→ie and drops an -s in du.', expFa: 'فعل "lesen" تغییر e→ie دارد: du liest.' },
-      { type: 'error', level: 'A1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Fähr', 'bitte', 'nicht', 'so', 'schnell!'], wrongIndex: 0, fix: 'Fahr', exp: 'Drop the umlaut in the du-imperative: Fahr!', expFa: 'اوملات در امر du حذف می‌شود: Fahr!' },
-      { type: 'error', level: 'A1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Am', 'Sommer', 'fahren', 'wir', 'ans', 'Meer.'], wrongIndex: 0, fix: 'Im', exp: 'Use "im" for seasons, not "am".', expFa: 'برای فصل‌ها از "im" استفاده کنید.' },
-      { type: 'error', level: 'A1', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Das', 'Bücher', 'liegen', 'auf', 'dem', 'Tisch.'], wrongIndex: 0, fix: 'Die', exp: 'All plural nouns take "die" in Nominativ.', expFa: 'همه اسم‌های جمع در Nominativ با "die" می‌آیند.' },
-      { type: 'error', level: 'A2', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'ist', 'um', '6', 'Uhr', 'geaufstanden.'], wrongIndex: 5, fix: 'aufgestanden', exp: '"ge-" goes between prefix and stem: aufgestanden.', expFa: 'پیشوند "ge-" بین پیشوند و ریشه می‌آید.' },
-      { type: 'error', level: 'A2', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Letztes', 'Jahr', 'könnte', 'ich', 'nicht', 'schwimmen.'], wrongIndex: 2, fix: 'konnte', exp: 'Präteritum of können has no umlaut: konnte.', expFa: 'ماضی ساده können اوملات ندارد: konnte.' },
-      { type: 'error', level: 'A2', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Was', 'hat', 'hier', 'gestern', 'passiert?'], wrongIndex: 1, fix: 'ist', exp: '"passieren" always takes "sein" in Perfekt.', expFa: 'فعل "passieren" همیشه با "sein" می‌آید.' },
-      { type: 'error', level: 'A2', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'komme', 'nicht,', 'weil', 'habe', 'ich', 'keine', 'Zeit.'], wrongIndex: 4, fix: 'ich ... habe (verb at end)', exp: '"weil" kicks the conjugated verb to the end.', expFa: '"weil" فعل را به انتهای جمله می‌فرستد.' },
-      { type: 'error', level: 'A2', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Es', 'regnet,', 'denn', 'ich', 'nehme', 'einen', 'Schirm.'], wrongIndex: 2, fix: 'deshalb (therefore)', exp: 'Use "deshalb" for result, "denn" for reason.', expFa: 'برای نتیجه از "deshalb" و برای دلیل از "denn" استفاده کنید.' },
-      { type: 'error', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Kannst', 'du', 'mich', 'bitte', 'helfen?'], wrongIndex: 2, fix: 'mir', exp: '"helfen" always takes Dativ: mir.', expFa: 'فعل "helfen" همیشه Dativ می‌گیرد: mir.' },
-      { type: 'error', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'sehe', 'der', 'Mann', 'dort.'], wrongIndex: 2, fix: 'den', exp: 'Masculine Akkusativ changes "der" to "den".', expFa: 'مذکر Akkusativ از "der" به "den" تغییر می‌کند.' },
-      { type: 'error', level: 'A2', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'gehe', 'im', 'Kino.'], wrongIndex: 2, fix: 'ins', exp: 'Direction (Wohin?) takes Akkusativ: ins Kino.', expFa: 'جهت (Wohin?) حالت Akkusativ می‌گیرد: ins Kino.' },
-      { type: 'error', level: 'A2', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'kaufe', 'den', 'blaue', 'Pullover.'], wrongIndex: 3, fix: 'blauen', exp: 'After "den", the adjective always takes "-en".', expFa: 'بعد از "den" صفت همیشه "-en" می‌گیرد.' },
-      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Das', 'Auto', 'hat', 'gerade', 'repariert.'], wrongIndex: 2, fix: 'wird (Passiv Präsens)', exp: 'Passive present uses "wird" + Partizip II.', expFa: 'مجهول حال با "wird" + Partizip II است.' },
-      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Nachdem', 'er', 'gegessen', 'hat,', 'ging', 'er', 'weg.'], wrongIndex: 3, fix: 'hatte (Plusquamperfekt)', exp: 'Before Präteritum "ging", use Plusquamperfekt "hatte".', expFa: 'قبل از گذشته ساده، ماضی بعید "hatte" می‌آید.' },
-      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'warte', 'für', 'den', 'Bus.'], wrongIndex: 2, fix: 'auf', exp: 'Fixed preposition: warten auf + Akkusativ.', expFa: 'حرف اضافه ثابت: warten auf + Akkusativ.' },
-      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'spricht', 'langsam,', 'um', 'alle', 'ihn', 'verstehen.'], wrongIndex: 3, fix: 'damit', exp: 'Different subjects require "damit", not "um".', expFa: 'وقتی فاعل دو جمله متفاوت است از "damit" استفاده کنید.' },
-      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'trinkt', 'weder', 'Kaffee', 'oder', 'Tee.'], wrongIndex: 4, fix: 'noch', exp: 'The pair is "weder ... noch", not "oder".', expFa: 'جفت حرف ربط: "weder ... noch".' },
-      { type: 'error', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'kenne', 'den', 'Namen', 'des', 'Kunde.'], wrongIndex: 5, fix: 'Kunden', exp: '"der Kunde" follows n-Deklination: des Kunden.', expFa: 'اسم "der Kunde" از N-Deklination پیروی می‌کند.' },
-      { type: 'error', level: 'B1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wegen', 'dem', 'Stau', 'kamen', 'wir', 'spät.'], wrongIndex: 1, fix: 'des Staus', exp: '"wegen" takes Genitiv: wegen des Staus.', expFa: '"wegen" حالت Genitiv می‌گیرد.' },
-      { type: 'error', level: 'B1', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Der', 'gelachte', 'Mann', 'winkt', 'uns', 'zu.'], wrongIndex: 1, fix: 'lachende (Partizip I)', exp: 'Active ongoing action uses Partizip I: der lachende Mann.', expFa: 'عمل فعال و در حال انجام با Partizip I است.' }
+      { type: 'error', level: 'A1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Fähr', 'bitte', 'nicht', 'so', 'schnell!'], wrongIndex: 0, fix: 'Fahr', exp: 'Umlaut changes (a→ä) are dropped in du-imperative.', expFa: 'تغییر اوملات (a→ä) در امر du حذف می‌شود.' },
+      { type: 'error', level: 'A1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wo', 'kommst', 'du?', '—', 'Aus', 'Berlin.'], wrongIndex: 0, fix: 'Woher', exp: 'Ask for origin ("Aus Berlin") with "Woher?".', expFa: 'برای پرسیدن مبدا از "Woher?" استفاده کنید.' },
+      { type: 'error', level: 'A1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Am', 'Sommer', 'fahren', 'wir', 'ans', 'Meer.'], wrongIndex: 0, fix: 'Im (im Sommer)', exp: 'Use "im" for seasons and months, not "am".', expFa: 'برای فصل‌ها و ماه‌ها از "im" استفاده کنید.' },
+      { type: 'error', level: 'A2', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Letztes', 'Jahr', 'könnte', 'ich', 'nicht', 'schwimmen.'], wrongIndex: 2, fix: 'konnte (Präteritum)', exp: 'Modal verbs drop their umlaut in Präteritum.', expFa: 'افعال وجهی در Präteritum اوملات ندارند.' },
+      { type: 'error', level: 'A2', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Sie', 'ist', 'um', '6', 'Uhr', 'geaufstanden.'], wrongIndex: 5, fix: 'aufgestanden', exp: 'In separable verbs, "ge-" goes between prefix and stem.', expFa: 'در افعال جداشدنی "ge-" بین پیشوند و ریشه می‌آید.' },
+      { type: 'error', level: 'A2', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'komme', 'nicht,', 'weil', 'ich', 'habe', 'keine', 'Zeit.'], wrongIndex: 5, fix: 'keine Zeit habe', exp: '"weil" kicks the conjugated verb to the end.', expFa: '"weil" فعل صرف‌شده را به انتهای جمله می‌فرستد.' },
+      { type: 'error', level: 'A2', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Beeil', 'dich,', 'sonst', 'du', 'verpasst', 'den', 'Bus!'], wrongIndex: 3, fix: 'verpasst du', exp: '"sonst" (Pos 1) inverts verb and subject.', expFa: '"sonst" (جایگاه ۱) فعل و فاعل را جابه‌جا می‌کند.' },
+      { type: 'error', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'sehe', 'der', 'Mann', 'auf', 'der', 'Straße.'], wrongIndex: 2, fix: 'den (Akkusativ)', exp: 'Masculine singular changes from "der" to "den" in Akkusativ.', expFa: 'مذکر مفرد در حالت Akkusativ برابر با "den" است.' },
+      { type: 'error', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Kannst', 'du', 'mich', 'bitte', 'helfen?'], wrongIndex: 2, fix: 'mir (Dativ)', exp: '"helfen" always takes Dativ: "mir".', expFa: 'فعل "helfen" همیشه حالت Dativ می‌گیرد.' },
+      { type: 'error', level: 'A2', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Das', 'Geschenk', 'ist', 'für', 'meinem', 'Vater.'], wrongIndex: 4, fix: 'meinen (Akkusativ)', exp: '"für" (FUDOG) takes Akkusativ: "meinen Vater".', expFa: '"für" (FUDOG) حالت Akkusativ می‌گیرد.' },
+      { type: 'error', level: 'A2', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'ist', 'genauso', 'groß', 'als', 'sein', 'Bruder.'], wrongIndex: 4, fix: 'wie (so ... wie)', exp: 'Equality comparisons always use "wie", not "als".', expFa: 'مقایسه برابری همیشه با "wie" است نه "als".' },
+      { type: 'error', level: 'A2', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'kaufe', 'den', 'blaue', 'Pullover.'], wrongIndex: 3, fix: 'blauen', exp: 'After "den" (Akkusativ masculine), adjective always takes -en.', expFa: 'بعد از "den" صفت همیشه پایانه -en می‌گیرد.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Das', 'Haus', 'hat', '1995', 'gebaut', 'wurde.'], wrongIndex: 2, fix: 'wurde ... gebaut', exp: 'Past passive uses "wurde" in Pos 2, not "hat".', expFa: 'مجهول گذشته با "wurde" ساخته می‌شود نه "hat".' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Nachdem', 'er', 'gegessen', 'hat,', 'ging', 'er', 'ins', 'Bett.'], wrongIndex: 3, fix: 'hatte (Plusquamperfekt)', exp: 'Earlier of two past actions uses Plusquamperfekt: "hatte".', expFa: 'عمل قدیمی‌تر در گذشته با Plusquamperfekt می‌آید.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'lässt', 'sein', 'Fahrrad', 'zu', 'reparieren.'], wrongIndex: 4, fix: 'reparieren (no "zu")', exp: '"lassen" takes an infinitive without "zu".', expFa: 'فعل "lassen" مصدر بدون "zu" می‌گیرد.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'trinkt', 'weder', 'Kaffee', 'oder', 'Tee.'], wrongIndex: 4, fix: 'noch (weder ... noch)', exp: 'Always pair "weder" with "noch".', expFa: 'همیشه "weder" را با "noch" جفت کنید.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Das', 'ist', 'nicht', 'nur', 'teuer,', 'aber', 'auch', 'schlecht.'], wrongIndex: 5, fix: 'sondern', exp: 'Always pair "nicht nur" with "sondern auch".', expFa: 'همیشه "nicht nur" را با "sondern auch" جفت کنید.' },
+      { type: 'error', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'kenne', 'den', 'Namen', 'des', 'Kunde.'], wrongIndex: 5, fix: 'Kunden (n-Dekl.)', exp: '"der Kunde" follows n-Deklination: "des Kunden".', expFa: 'اسم "der Kunde" از N-Deklination پیروی می‌کند.' },
+      { type: 'error', level: 'B1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wegen', 'dem', 'Stau', 'kamen', 'wir', 'zu', 'spät.'], wrongIndex: 1, fix: 'des Staus (Genitiv)', exp: 'Standard written German uses Genitiv after "wegen": "wegen des Staus".', expFa: 'در آلمانی استاندارد "wegen" حالت Genitiv می‌گیرد.' },
+      { type: 'error', level: 'B1', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Das', 'öffnende', 'Fenster', 'ist', 'sehr', 'groß.'], wrongIndex: 1, fix: 'geöffnete (P.II)', exp: 'Use Partizip II ("geöffnete") for a completed/passive state.', expFa: 'برای حالت کامل‌شده و مجهول از Partizip II استفاده کنید.' },
+
+      // --- FINAL +65 EXPANSION TO HIT 450+ TOTAL QUESTIONS ---
+      // 25 Typing
+      { type: 'type', level: 'A1', category: 'Verben', prompt: 'Ich ___ (wohnen) in Berlin.', answer: 'wohne', exp: 'Regular verb with ich takes -e.', expFa: 'فعل باقاعده با ich پایانه -e می‌گیرد.' },
+      { type: 'type', level: 'A1', category: 'Verben', prompt: 'Du ___ (schlafen) sehr lange.', answer: 'schläfst', exp: '"schlafen" changes a→ä in du and er/sie/es.', expFa: 'فعل "schlafen" تغییر a→ä می‌دهد.' },
+      { type: 'type', level: 'A1', category: 'Verben', prompt: 'Ihr ___ (sein) sehr freundlich.', answer: 'seid', exp: 'Conjugation of "sein" for ihr is "seid".', expFa: 'صرف "sein" برای ihr برابر با "seid" است.' },
+      { type: 'type', level: 'A1', category: 'Verben', prompt: 'Er ___ (mögen) keine Schokolade.', answer: 'mag', exp: '"mögen" has no ending in ich/er/sie/es: mag.', expFa: 'فعل "mögen" در ich/er/sie/es پایانه ندارد.' },
+      { type: 'type', level: 'A1', category: 'Sätze & Fragen', prompt: '___ (where from?) kommst du? — Aus dem Iran.', answer: 'Woher', exp: '"Woher?" asks for origin.', expFa: '"Woher?" برای پرسیدن مبدا است.' },
+      { type: 'type', level: 'A1', category: 'Sätze & Fragen', prompt: '___ (when?) beginnt der Kurs?', answer: 'Wann', exp: '"Wann?" asks for time.', expFa: '"Wann?" برای پرسیدن زمان است.' },
+      { type: 'type', level: 'A1', category: 'Nomen & Pronomen', prompt: '___ (der/die/das) Bücher liegen dort.', answer: 'Die', exp: 'All plural nouns take "die" in Nom/Akk.', expFa: 'تمام اسم‌های جمع در Nom/Akk حرف تعریف "die" می‌گیرند.' },
+      { type: 'type', level: 'A2', category: 'Verben', prompt: 'Wir ___ (haben, Präteritum) keine Zeit.', answer: 'hatten', exp: 'Präteritum of haben for wir is "hatten".', expFa: 'گذشته ساده haben برای wir برابر با "hatten" است.' },
+      { type: 'type', level: 'A2', category: 'Verben', prompt: 'Er hat das Bild ___ (bezahlen, P.II).', answer: 'bezahlt', exp: 'Inseparable prefix "be-" never takes ge-.', expFa: 'پیشوند جدانشدنی "be-" هرگز ge- نمی‌گیرد.' },
+      { type: 'type', level: 'A2', category: 'Verben', prompt: 'Wir haben ___ (wir) lange nicht gesehen.', answer: 'uns', exp: 'Reciprocal pronoun for wir is "uns".', expFa: 'ضمیر دوسویه برای wir برابر با "uns" است.' },
+      { type: 'type', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Ich kaufe ___ (dieser) Jacke.', answer: 'diese', exp: 'Feminine Akkusativ demonstrative is "diese".', expFa: 'ضمیر اشاره مؤنث Akkusativ برابر با "diese" است.' },
+      { type: 'type', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Das Buch gehört ___ (die) Lehrerin.', answer: 'der', exp: '"gehören" takes Dativ; feminine is "der".', expFa: 'فعل "gehören" حالت Dativ می‌گیرد.' },
+      { type: 'type', level: 'A2', category: 'Präpositionen', prompt: 'Wir gehen ___ (through) den Park.', answer: 'durch', exp: '"durch" (FUDOG) takes Akkusativ.', expFa: '"durch" حالت Akkusativ می‌گیرد.' },
+      { type: 'type', level: 'A2', category: 'Präpositionen', prompt: 'Ich bin ___ (bei + dem) Arzt.', answer: 'beim', exp: '"bei dem" contracts to "beim".', expFa: 'ترکیب "bei dem" به صورت "beim" ادغام می‌شود.' },
+      { type: 'type', level: 'A2', category: 'Präpositionen', prompt: 'Ich fliege ___ (for, duration) zwei Wochen weg.', answer: 'für', exp: '"für + Akkusativ" expresses planned duration.', expFa: '"für" برای مدت زمان برنامه‌ریزی‌شده است.' },
+      { type: 'type', level: 'A2', category: 'Adjektive', prompt: 'Er ist genauso groß ___ (as) sein Bruder.', answer: 'wie', exp: 'Equality uses "so ... wie".', expFa: 'برابری با "so ... wie" بیان می‌شود.' },
+      { type: 'type', level: 'A2', category: 'Adjektive', prompt: 'In einer ___ (groß) Stadt gibt es viel Verkehr.', answer: 'großen', exp: 'After Dativ "einer", adjective takes -en.', expFa: 'بعد از "einer" صفت پایانه -en می‌گیرد.' },
+      { type: 'type', level: 'A2', category: 'Wortbildung', prompt: '___ (der/die/das) Zeitung.', answer: 'Die', exp: 'All nouns ending in -ung are feminine.', expFa: 'تمام اسم‌های ختم به -ung مؤنث هستند.' },
+      { type: 'type', level: 'A2', category: 'Wortbildung', prompt: '___ (der/die/das) Mädchen.', answer: 'Das', exp: 'All diminutives ending in -chen are neuter.', expFa: 'تمام اسم‌های ختم به -chen خنثی هستند.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Er hat sich ___ (for) die Antwort entschuldigt.', answer: 'für', exp: 'Fixed preposition: sich entschuldigen für + AKK.', expFa: 'حرف اضافه ثابت: sich entschuldigen für.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Sie träumt ___ (of) einer Weltreise.', answer: 'von', exp: 'Fixed preposition: träumen von + DAT.', expFa: 'حرف اضافه ثابت: träumen von.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Das hängt ___ (on) dem Wetter ab.', answer: 'von', exp: 'Fixed preposition: abhängen von + DAT.', expFa: 'حرف اضافه ثابت: abhängen von.' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: '___ (before) du gehst, mach das Licht aus.', answer: 'Bevor', exp: '"bevor" sends the verb to the end.', expFa: '"bevor" فعل را به انتها می‌فرستد.' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Entweder wir gehen ___ (or) wir bleiben hier.', answer: 'oder', exp: 'Pair "entweder" with "oder".', expFa: 'جفت حرف ربط: "entweder ... oder".' },
+      { type: 'type', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Ich habe nichts ___ (neu) gefunden.', answer: 'Neues', exp: 'After "nichts", nominalized adjectives take -es.', expFa: 'بعد از "nichts" صفت اسمی‌شده -es می‌گیرد.' },
+
+      // 20 Word Order
+      { type: 'order', level: 'A1', category: 'Verben', prompt: 'Build the sentence (du-imperative):', words: ['Gib', 'mir', 'bitte', 'das', 'Salz!'], answer: 'Gib mir bitte das Salz!', exp: 'e→i verbs keep the change in du-imperative.', expFa: 'افعال e→i در امر du تغییر مصوت را حفظ می‌کنند.' },
+      { type: 'order', level: 'A1', category: 'Sätze & Fragen', prompt: 'Build the sentence (Satzklammer):', words: ['Am', 'Montag', 'stehe', 'ich', 'früh', 'auf'], answer: 'Am Montag stehe ich früh auf', exp: 'Verb in Pos 2, separable prefix at the end.', expFa: 'فعل در جایگاه ۲، پیشوند جداشدنی در انتها.' },
+      { type: 'order', level: 'A1', category: 'Nomen & Pronomen', prompt: 'Build the sentence (nie):', words: ['Ich', 'esse', 'nie', 'Fleisch'], answer: 'Ich esse nie Fleisch', exp: '"nie" sits in the middle field before the noun.', expFa: '"nie" قبل از اسم می‌آید.' },
+      { type: 'order', level: 'A2', category: 'Verben', prompt: 'Build the Perfekt sentence (inseparable):', words: ['Ich', 'habe', 'den', 'Text', 'gut', 'verstanden'], answer: 'Ich habe den Text gut verstanden', exp: 'Inseparable "verstanden" takes no ge-.', expFa: 'شکل "verstanden" پیشوند ge- نمی‌گیرد.' },
+      { type: 'order', level: 'A2', category: 'Verben', prompt: 'Build the reflexive sentence (Akkusativ):', words: ['Ich', 'freue', 'mich', 'auf', 'den', 'Urlaub'], answer: 'Ich freue mich auf den Urlaub', exp: 'Fixed phrase: sich freuen auf + Akkusativ.', expFa: 'ترکیب ثابت: sich freuen auf.' },
+      { type: 'order', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Build the Dativ verb sentence:', words: ['Der', 'Film', 'gefällt', 'mir', 'sehr', 'gut'], answer: 'Der Film gefällt mir sehr gut', exp: '"gefallen" takes Dativ ("mir").', expFa: 'فعل "gefallen" حالت Dativ می‌گیرد.' },
+      { type: 'order', level: 'A2', category: 'Präpositionen', prompt: 'Build the "mit ... zu" sentence:', words: ['Ich', 'fahre', 'mit', 'dem', 'Bus', 'zur', 'Arbeit'], answer: 'Ich fahre mit dem Bus zur Arbeit', exp: 'Both "mit" and "zu" take Dativ.', expFa: 'هر دو حرف اضافه "mit" و "zu" حالت Dativ می‌گیرند.' },
+      { type: 'order', level: 'A2', category: 'Präpositionen', prompt: 'Build the FUDOG sentence ("für"):', words: ['Das', 'Geschenk', 'ist', 'für', 'meinen', 'Vater'], answer: 'Das Geschenk ist für meinen Vater', exp: '"für" takes Akkusativ masculine ("meinen").', expFa: '"für" حالت Akkusativ می‌گیرد.' },
+      { type: 'order', level: 'A2', category: 'Adjektive', prompt: 'Build the "ein" adjective sentence:', words: ['Das', 'ist', 'ein', 'neues', 'Auto'], answer: 'Das ist ein neues Auto', exp: 'Neuter Nominativ after "ein" → -es.', expFa: 'خنثی Nominativ بعد از "ein" → -es.' },
+      { type: 'order', level: 'A2', category: 'Adjektive', prompt: 'Build the equality comparison:', words: ['Er', 'ist', 'genauso', 'groß', 'wie', 'du'], answer: 'Er ist genauso groß wie du', exp: 'Equality always uses "wie".', expFa: 'برابری همیشه با "wie" بیان می‌شود.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the polite Konjunktiv II request:', words: ['Könntest', 'du', 'mir', 'bitte', 'helfen?'], answer: 'Könntest du mir bitte helfen?', exp: '"Könntest" in Pos 1, infinitive at the end.', expFa: '"Könntest" در جایگاه ۱ و مصدر در انتها.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the "sich lassen" sentence:', words: ['Das', 'Problem', 'lässt', 'sich', 'leicht', 'lösen'], answer: 'Das Problem lässt sich leicht lösen', exp: '"sich lassen + Infinitiv" expresses possibility.', expFa: 'ساختار "sich lassen" بیانگر امکان است.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the positional sentence (Wo?):', words: ['Das', 'Buch', 'liegt', 'auf', 'dem', 'Tisch'], answer: 'Das Buch liegt auf dem Tisch', exp: '"liegen" is static (Wo? + Dativ).', expFa: '"liegen" موقعیت ثابت (Wo? + Dativ) است.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "ob" indirect question:', words: ['Ich', 'weiß', 'nicht,', 'ob', 'sie', 'kommt'], answer: 'Ich weiß nicht, ob sie kommt', exp: '"ob" kicks the verb to the end.', expFa: '"ob" فعل را به انتها می‌فرستد.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "bevor" clause:', words: ['Bevor', 'du', 'gehst,', 'mach', 'das', 'Licht', 'aus'], answer: 'Bevor du gehst, mach das Licht aus', exp: 'Verb at end in "bevor", imperative in main clause.', expFa: 'فعل در انتهای جمله "bevor" و امر در جمله اصلی.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "nicht nur ... sondern auch" sentence:', words: ['Er', 'ist', 'nicht', 'nur', 'klug,', 'sondern', 'auch', 'nett'], answer: 'Er ist nicht nur klug, sondern auch nett', exp: 'Pair "nicht nur" with "sondern auch".', expFa: 'جفت حرف ربط: "nicht nur ... sondern auch".' },
+      { type: 'order', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Build the "alles Gute" sentence:', words: ['Ich', 'wünsche', 'dir', 'alles', 'Gute!'], answer: 'Ich wünsche dir alles Gute!', exp: 'Nominalized adjective after "alles" takes -e.', expFa: 'صفت اسمی‌شده بعد از "alles" پایانه -e می‌گیرد.' },
+      { type: 'order', level: 'B1', category: 'Präpositionen', prompt: 'Build the "innerhalb" sentence:', words: ['Innerhalb', 'einer', 'Woche', 'ist', 'es', 'fertig'], answer: 'Innerhalb einer Woche ist es fertig', exp: '"innerhalb" takes Genitiv and sits in Pos 1.', expFa: '"innerhalb" حالت Genitiv می‌گیرد.' },
+      { type: 'order', level: 'B1', category: 'Präpositionen', prompt: 'Build the "wofür" question:', words: ['Wofür', 'interessierst', 'du', 'dich?'], answer: 'Wofür interessierst du dich?', exp: 'Ask about things with "für" using "Wofür?".', expFa: 'پرسش درباره شیء با "für" برابر با "Wofür?" است.' },
+      { type: 'order', level: 'B1', category: 'Adjektive', prompt: 'Build the no-article Dativ sentence:', words: ['Mit', 'heißem', 'Wasser', 'schmeckt', 'er', 'besser'], answer: 'Mit heißem Wasser schmeckt er besser', exp: 'Neuter Dativ without article takes -em.', expFa: 'خنثی Dativ بدون حرف تعریف پایانه -em می‌گیرد.' },
+
+      // 20 Error Spotting
+      { type: 'error', level: 'A1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'sprechen', 'sehr', 'gut', 'Englisch.'], wrongIndex: 1, fix: 'spricht', exp: '"sprechen" changes e→i in er/sie/es.', expFa: 'فعل "sprechen" تغییر e→i می‌دهد.' },
+      { type: 'error', level: 'A1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'wisse', 'nicht,', 'wo', 'er', 'ist.'], wrongIndex: 1, fix: 'weiß', exp: '"wissen" takes no ending in ich.', expFa: 'فعل "wissen" در صرف ich پایانه نمی‌گیرد.' },
+      { type: 'error', level: 'A1', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'trinke', 'nicht', 'Kaffee,', 'ich', 'trinke', 'Tee.'], wrongIndex: 2, fix: 'keinen', exp: 'Negate zero-article nouns with "kein-".', expFa: 'اسم بدون حرف تعریف را با "kein-" منفی کنید.' },
+      { type: 'error', level: 'A1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Der', 'Laden', 'ist', 'am', '9', 'bis', '18', 'Uhr', 'offen.'], wrongIndex: 3, fix: 'von (von ... bis)', exp: 'Time spans use "von ... bis".', expFa: 'بازه زمانی با "von ... bis" بیان می‌شود.' },
+      { type: 'error', level: 'A2', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Gestern', 'war', 'ich', 'müde', 'und', 'müsste', 'schlafen.'], wrongIndex: 5, fix: 'musste', exp: 'Präteritum of müssen drops the umlaut.', expFa: 'گذشته ساده müssen اوملات ندارد.' },
+      { type: 'error', level: 'A2', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wir', 'haben', 'am', 'Wochenende', 'zu', 'Hause', 'geblieben.'], wrongIndex: 1, fix: 'sind (sind geblieben)', exp: '"bleiben" always takes "sein" in Perfekt.', expFa: 'فعل "bleiben" همیشه با "sein" می‌آید.' },
+      { type: 'error', level: 'A2', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'weiß,', 'weil', 'er', 'morgen', 'kommt.'], wrongIndex: 2, fix: 'dass', exp: 'Use "dass" (that), not "weil" (because), after "Ich weiß".', expFa: 'بعد از "Ich weiß" از "dass" استفاده کنید.' },
+      { type: 'error', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'gibt', 'das', 'Kind', 'ein', 'Buch.'], wrongIndex: 2, fix: 'dem (Dativ)', exp: 'Neuter singular Dativ is "dem".', expFa: 'خنثی مفرد در حالت Dativ برابر با "dem" است.' },
+      { type: 'error', level: 'A2', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wie', 'schmeckt', 'dich', 'der', 'Kuchen?'], wrongIndex: 2, fix: 'dir (Dativ)', exp: '"schmecken" always takes Dativ.', expFa: 'فعل "schmecken" همیشه Dativ می‌گیرد.' },
+      { type: 'error', level: 'A2', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'bin', 'zu', 'dem', 'Arzt', 'heute.'], wrongIndex: 2, fix: 'beim (location)', exp: 'Location at a person uses "beim", not "zu dem".', expFa: 'حضور نزد شخص با "beim" بیان می‌شود.' },
+      { type: 'error', level: 'A2', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'fährt', 'zu', 'Berlin.'], wrongIndex: 2, fix: 'nach (cities)', exp: 'Cities without an article take "nach".', expFa: 'شهرهای بدون حرف تعریف با "nach" می‌آیند.' },
+      { type: 'error', level: 'A2', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Sie', 'trinkt', 'mehr', 'Tee', 'als', 'Kaffee.'], wrongIndex: 2, fix: 'lieber (preference)', exp: 'Preference comparative of "gern" is "lieber".', expFa: 'صفت تفضیلی ترجیح برابر با "lieber" است.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Morgen', 'wurde', 'es', 'sicher', 'regnen.'], wrongIndex: 1, fix: 'wird (Futur I)', exp: 'Futur I uses "wird" + infinitive, not "wurde".', expFa: 'آینده (Futur I) با "wird" ساخته می‌شود.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'warte', 'für', 'den', 'Bus.'], wrongIndex: 2, fix: 'auf (warten auf)', exp: 'Fixed preposition: warten auf + Akkusativ.', expFa: 'حرف اضافه ثابت: warten auf.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Sie', 'träumt', 'über', 'eine', 'Weltreise.'], wrongIndex: 2, fix: 'von einer', exp: 'Fixed preposition: träumen von + Dativ.', expFa: 'حرف اضافه ثابت: träumen von.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Je', 'mehr', 'du', 'übst,', 'als', 'besser', 'sprichst', 'du.'], wrongIndex: 4, fix: 'desto', exp: 'Pair "je" with "desto" (or "umso").', expFa: 'جفت حرف ربط تناسبی "je ... desto" است.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'ging', 'weg,', 'um', 'ein', 'Wort', 'zu', 'sagen.'], wrongIndex: 3, fix: 'ohne (without)', exp: 'Use "ohne ... zu" for "without doing something".', expFa: 'برای «بدون انجام کاری» از "ohne ... zu" استفاده کنید.' },
+      { type: 'error', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'wünsche', 'dir', 'alles', 'Gut!'], wrongIndex: 4, fix: 'Gute', exp: 'After "alles", nominalized adjectives take -e.', expFa: 'بعد از "alles" صفت اسمی‌شده -e می‌گیرد.' },
+      { type: 'error', level: 'B1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wofür', 'sprichst', 'du?', '—', 'Mit', 'meinem', 'Chef.'], wrongIndex: 0, fix: 'Mit wem', exp: 'Never use "wo-" for people; ask "Mit wem?".', expFa: 'برای اشخاص از "wo-" استفاده نکنید.' },
+      { type: 'error', level: 'B1', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Der', 'gelachte', 'Mann', 'winkt', 'uns', 'zu.'], wrongIndex: 1, fix: 'lachende (P.I)', exp: 'Use Partizip I ("lachende") for active, ongoing action.', expFa: 'برای عمل فعال و در حال انجام از Partizip I استفاده کنید.' },
+
+      // --- +100 FRESH NON-DUPLICATE DRILLS (Zweiteilige Konnektoren, Daily Phrases & Core Grammar) ---
+      // 30 MCQ
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: '___ das Essen war lecker, ___ der Service war sehr langsam.',
+        options: ['Zwar ... aber', 'Weder ... noch', 'Entweder ... oder', 'Je ... desto'],
+        answer: 0,
+        exp: '"zwar ... aber" expresses a concession ("admittedly/true ... but").',
+        expFa: 'ساختار "zwar ... aber" به معنی «درست است که ... اما ...» است.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: '___ habe ich wenig Zeit, ___ möchte ich dir trotzdem helfen.',
+        options: ['Einerseits ... andererseits', 'Sowohl ... als auch', 'Weder ... noch', 'Entweder ... oder'],
+        answer: 0,
+        exp: '"einerseits ... andererseits" contrasts two sides of a situation.',
+        expFa: 'ساختار "einerseits ... andererseits" به معنی «از یک طرف ... از طرف دیگر» است.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Wir können ___ mit dem Zug fahren ___ das Auto nehmen.',
+        options: ['entweder ... oder', 'weder ... noch', 'zwar ... aber', 'je ... desto'],
+        answer: 0,
+        exp: '"entweder ... oder" offers an exclusive choice between two options.',
+        expFa: 'ساختار "entweder ... oder" برای انتخاب بین دو گزینه به کار می‌رود («یا ... یا ...»).'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Die Wohnung ist ___ groß ___ hell, ideal für eine Familie.',
+        options: ['sowohl ... als auch', 'weder ... noch', 'entweder ... oder', 'zwar ... aber'],
+        answer: 0,
+        exp: '"sowohl ... als auch" adds two positive qualities ("both ... and").',
+        expFa: 'ساختار "sowohl ... als auch" یعنی «هم ... و هم ...».'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Mein Bruder spricht ___ Spanisch ___ Italienisch.',
+        options: ['weder ... noch', 'sowohl ... oder', 'entweder ... noch', 'nicht ... aber'],
+        answer: 0,
+        exp: '"weder ... noch" negates both options ("neither ... nor").',
+        expFa: 'ساختار "weder ... noch" هر دو مورد را منفی می‌کند («نه ... و نه ...»).'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Er ist nicht nur ein guter Arzt, ___ auch ein toller Mensch.',
+        options: ['sondern', 'aber', 'oder', 'denn'],
+        answer: 0,
+        exp: 'Always pair "nicht nur" with "sondern auch".',
+        expFa: 'همیشه "nicht nur" را با "sondern auch" جفت کنید.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Je länger man in Deutschland lebt, ___ leichter versteht man die Sprache.',
+        options: ['desto', 'als', 'wie', 'sondern'],
+        answer: 0,
+        exp: '"je ... desto" links two comparatives ("the longer ..., the easier ...").',
+        expFa: 'ساختار "je ... desto" دو صفت تفضیلی را به هم وصل می‌کند.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Das Angebot ist ___ günstig, ___ es gibt leider keine Garantie.',
+        options: ['zwar ... aber', 'weder ... noch', 'entweder ... oder', 'sowohl ... als auch'],
+        answer: 0,
+        exp: '"zwar ... aber" concedes a positive point before introducing a limitation.',
+        expFa: 'ساختار "zwar ... aber" نکته مثبت را تأیید و سپس محدودیت را بیان می‌کند.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Ich mag ___ im Sommer schwimmen ___ im Winter Ski fahren.',
+        options: ['sowohl ... als auch', 'weder ... noch', 'entweder ... noch', 'zwar ... aber'],
+        answer: 0,
+        exp: 'Use "sowohl ... als auch" to connect two activities you both enjoy.',
+        expFa: 'برای بیان علاقه به هر دو فعالیت از "sowohl ... als auch" استفاده کنید.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Er hat ___ Zeit ___ Geld für einen langen Urlaub.',
+        options: ['weder ... noch', 'sowohl ... oder', 'entweder ... noch', 'je ... desto'],
+        answer: 0,
+        exp: '"weder ... noch" means "neither time nor money".',
+        expFa: '"weder ... noch" یعنی «نه وقت و نه پول».'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: '___ wir beeilen uns, ___ wir verpassen den letzten Zug.',
+        options: ['Entweder ... oder', 'Weder ... noch', 'Sowohl ... als auch', 'Je ... desto'],
+        answer: 0,
+        exp: '"entweder ... oder" states two mutually exclusive outcomes.',
+        expFa: '"entweder ... oder" دو نتیجه جایگزین را بیان می‌کند.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Einerseits möchte ich mehr verdienen, ___ will ich mehr Freizeit haben.',
+        options: ['andererseits', 'deshalb', 'sondern', 'noch'],
+        answer: 0,
+        exp: 'Always pair "einerseits" with "andererseits" (with verb in Pos 2 after it).',
+        expFa: 'همیشه "einerseits" را با "andererseits" جفت کنید.'
+      },
+      {
+        type: 'mcq', level: 'A1', category: 'Sätze & Fragen',
+        prompt: 'Wenn jemand "Vielen Dank!" sagt, antwortet man höflich: ___!',
+        options: ['Gern geschehen', 'Gute Besserung', 'Guten Appetit', 'Schönen Feierabend'],
+        answer: 0,
+        exp: 'Daily phrase: "Gern geschehen!" means "You\'re welcome!".',
+        expFa: 'عبارت روزمره: "Gern geschehen!" یعنی «خواهش می‌کنم / قابلی نداره».'
+      },
+      {
+        type: 'mcq', level: 'A1', category: 'Sätze & Fragen',
+        prompt: 'Wenn ein Freund krank ist, wünscht man ihm: Gute ___!',
+        options: ['Besserung', 'Fahrt', 'Nacht', 'Reise'],
+        answer: 0,
+        exp: 'Daily phrase: "Gute Besserung!" means "Get well soon!".',
+        expFa: 'عبارت روزمره: "Gute Besserung!" یعنی «امیدوارم زودتر خوب بشی / بلا به دور».'
+      },
+      {
+        type: 'mcq', level: 'A2', category: 'Sätze & Fragen',
+        prompt: 'Am Ende des Arbeitstages sagt man zu Kollegen: Schönen ___!',
+        options: ['Feierabend', 'Appetit', 'Urlaub', 'Schlaf'],
+        answer: 0,
+        exp: 'Daily phrase: "Schönen Feierabend!" wishes someone a nice evening after work.',
+        expFa: 'عبارت روزمره: "Schönen Feierabend!" در پایان ساعت کاری به همکاران گفته می‌شود.'
+      },
+      {
+        type: 'mcq', level: 'A2', category: 'Sätze & Fragen',
+        prompt: 'Wenn jemand gleich eine Prüfung hat, sagt man: Viel ___!',
+        options: ['Erfolg', 'Bescheid', 'Ruhe', 'Ahnung'],
+        answer: 0,
+        exp: 'Daily phrase: "Viel Erfolg!" means "Good luck / Much success!".',
+        expFa: 'عبارت روزمره: "Viel Erfolg!" یعنی «موفق باشی!».'
+      },
+      {
+        type: 'mcq', level: 'A2', category: 'Sätze & Fragen',
+        prompt: 'Im Restaurant beim Bezahlen: Die ___, bitte!',
+        options: ['Rechnung', 'Zeitung', 'Quittung', 'Wohnung'],
+        answer: 0,
+        exp: 'Daily phrase: "Die Rechnung, bitte!" means "The bill, please!".',
+        expFa: 'عبارت روزمره در رستوران: "Die Rechnung, bitte!" یعنی «لطفاً صورتحساب!».'
+      },
+      {
+        type: 'mcq', level: 'A2', category: 'Sätze & Fragen',
+        prompt: 'Wenn man sich nicht sicher ist, sagt man: Es kommt ___ an.',
+        options: ['darauf', 'dafür', 'damit', 'daran'],
+        answer: 0,
+        exp: 'Daily phrase: "Es kommt darauf an" = "It depends".',
+        expFa: 'عبارت روزمره: "Es kommt darauf an" یعنی «بستگی دارد».'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Das ist mir völlig ___. (I don\'t care at all)',
+        options: ['egal', 'fertig', 'richtig', 'klug'],
+        answer: 0,
+        exp: 'Daily phrase: "Das ist mir egal" = "I don\'t mind / It\'s all the same to me".',
+        expFa: 'عبارت روزمره: "Das ist mir egal" یعنی «اصلاً برام فرقی نمی‌کنه».'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Sätze & Fragen',
+        prompt: 'Ich habe es ___ vergessen! (completely)',
+        options: ['völlig', 'noch', 'weder', 'desto'],
+        answer: 0,
+        exp: 'Daily phrase: "Ich habe es völlig vergessen" = "I completely forgot".',
+        expFa: 'عبارت روزمره: "völlig vergessen" یعنی «کاملاً فراموش کردن».'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Verben',
+        prompt: 'Er ___ sich ___ das schlechte Wetter geärgert.',
+        options: ['hat ... über', 'ist ... über', 'hat ... auf', 'hat ... für'],
+        answer: 0,
+        exp: 'Fixed verb + preposition: sich ärgern über + Akkusativ (Perfekt with haben).',
+        expFa: 'حرف اضافه ثابت: sich ärgern über + Akkusativ (پرفکت با haben).'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Verben',
+        prompt: 'Sie nimmt ___ dem Deutschkurs teil.',
+        options: ['an', 'auf', 'für', 'über'],
+        answer: 0,
+        exp: 'Fixed verb + preposition: teilnehmen an + Dativ.',
+        expFa: 'حرف اضافه ثابت: teilnehmen an + Dativ.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Verben',
+        prompt: 'Ich möchte mich ___ der Firma bewerben.',
+        options: ['bei', 'auf', 'für', 'mit'],
+        answer: 0,
+        exp: 'Fixed verb + preposition: sich bewerben bei (company) + um (job).',
+        expFa: 'حرف اضافه ثابت: sich bewerben bei (شرکت) و um (شغل).'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Verben',
+        prompt: 'Wir haben uns ___ diese Wohnung entschieden.',
+        options: ['für', 'auf', 'an', 'von'],
+        answer: 0,
+        exp: 'Fixed verb + preposition: sich entscheiden für + Akkusativ.',
+        expFa: 'حرف اضافه ثابت: sich entscheiden für + Akkusativ.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Verben',
+        prompt: 'Die Schüler bereiten sich ___ die Prüfung vor.',
+        options: ['auf', 'für', 'über', 'an'],
+        answer: 0,
+        exp: 'Fixed verb + preposition: sich vorbereiten auf + Akkusativ.',
+        expFa: 'حرف اضافه ثابت: sich vorbereiten auf + Akkusativ.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Nomen & Pronomen',
+        prompt: 'Die Mutter, ___ Kind weint, beruhigt es.',
+        options: ['deren', 'dessen', 'die', 'der'],
+        answer: 0,
+        exp: 'Possessive relative pronoun for a feminine noun ("die Mutter") is "deren".',
+        expFa: 'ضمیر موصولی ملکی برای اسم مؤنث ("die Mutter") برابر با "deren" است.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Nomen & Pronomen',
+        prompt: 'Der Freund, ___ Fahrrad kaputt ist, fährt Bus.',
+        options: ['dessen', 'deren', 'der', 'dem'],
+        answer: 0,
+        exp: 'Possessive relative pronoun for a masculine noun ("der Freund") is "dessen".',
+        expFa: 'ضمیر موصولی ملکی برای اسم مذکر ("der Freund") برابر با "dessen" است.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Präpositionen',
+        prompt: '___ des Lärms konnte ich nicht schlafen.',
+        options: ['Wegen', 'Trotz', 'Während', 'Innerhalb'],
+        answer: 0,
+        exp: '"wegen" (because of) takes Genitiv and gives the reason.',
+        expFa: '"wegen" (به خاطرِ) حالت Genitiv می‌گیرد و علت را بیان می‌کند.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Präpositionen',
+        prompt: '___ der Pause sprechen die Studenten über den Film.',
+        options: ['Während', 'Wegen', 'Trotz', 'Gegenüber'],
+        answer: 0,
+        exp: '"während" (during) takes Genitiv: während der Pause.',
+        expFa: '"während" (در طولِ / هنگامِ) حالت Genitiv می‌گیرد.'
+      },
+      {
+        type: 'mcq', level: 'B1', category: 'Adjektive',
+        prompt: 'Das ___ Wasser im Topf ist sehr heiß. (kochen, P.I)',
+        options: ['kochende', 'gekochte', 'kochend', 'kochte'],
+        answer: 0,
+        exp: 'Partizip I ("kochende") means water that is actively boiling right now.',
+        expFa: 'Partizip I ("kochende") نشان‌دهنده آبی است که هم‌اکنون در حال جوشیدن است.'
+      },
+
+      // 30 TYPING (Lückentext)
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Zwar ist die Stadt laut, ___ (but) sie ist sehr interessant.', answer: 'aber', exp: 'Pair "zwar" with "aber".', expFa: 'جفت حرف ربط: "zwar ... aber".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Einerseits spart man Geld, ___ (on the other hand) dauert es länger.', answer: 'andererseits', exp: 'Pair "einerseits" with "andererseits".', expFa: 'جفت حرف ربط: "einerseits ... andererseits".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Sie spricht ___ (both) Deutsch als auch Englisch.', answer: 'sowohl', exp: 'Double connector: "sowohl ... als auch".', expFa: 'حرف ربط دوتایی: "sowohl ... als auch".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Er isst ___ (neither) Fleisch noch Fisch.', answer: 'weder', exp: 'Double connector: "weder ... noch".', expFa: 'حرف ربط دوتایی: "weder ... noch".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Wir fahren ___ (either) nach Rom oder nach Wien.', answer: 'entweder', exp: 'Double connector: "entweder ... oder".', expFa: 'حرف ربط دوتایی: "entweder ... oder".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: '___ (the) älter ich werde, desto ruhiger bin ich.', answer: 'Je', exp: 'Proportional connector: "je ... desto".', expFa: 'حرف ربط تناسبی: "je ... desto".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Je schneller wir arbeiten, ___ (the) früher sind wir fertig.', answer: 'desto', exp: 'Pair "je" with "desto" (or "umso").', expFa: 'همیشه "je" را با "desto" جفت کنید.' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Er liest nicht nur Romane, ___ (but) auch Biografien.', answer: 'sondern', exp: 'Pair "nicht nur" with "sondern auch".', expFa: 'جفت حرف ربط: "nicht nur ... sondern auch".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Sowohl die Lehrerin ___ (and) auch die Schüler lachen.', answer: 'als', exp: 'Double connector: "sowohl ... als auch".', expFa: 'حرف ربط دوتایی: "sowohl ... als auch".' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Weder meine Schwester ___ (nor) mein Bruder kommen mit.', answer: 'noch', exp: 'Double connector: "weder ... noch".', expFa: 'حرف ربط دوتایی: "weder ... noch".' },
+      { type: 'type', level: 'A1', category: 'Sätze & Fragen', prompt: 'Wie sagt man "You\'re welcome"? — Gern ___!', answer: 'geschehen', exp: 'Daily phrase: "Gern geschehen!".', expFa: 'عبارت روزمره: "Gern geschehen!" (خواهش می‌کنم).' },
+      { type: 'type', level: 'A1', category: 'Sätze & Fragen', prompt: 'Nach dem Niesen sagt man: ___!', answer: 'Gesundheit', exp: 'Daily phrase: "Gesundheit!" (bless you).', expFa: 'عبارت روزمره: "Gesundheit!" (عافیت باشد).' },
+      { type: 'type', level: 'A2', category: 'Sätze & Fragen', prompt: 'Wenn jemand krank ist: Gute ___!', answer: 'Besserung', exp: 'Daily phrase: "Gute Besserung!" (get well soon).', expFa: 'عبارت روزمره: "Gute Besserung!" (بهبودی کامل).' },
+      { type: 'type', level: 'A2', category: 'Sätze & Fragen', prompt: 'Sag mir bitte ___ (know/heads-up), wenn du da bist.', answer: 'Bescheid', exp: 'Daily phrase: "Bescheid sagen" = to let someone know.', expFa: 'عبارت روزمره: "Bescheid sagen" یعنی اطلاع دادن.' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Es kommt ___ (on it) an, wie das Wetter ist.', answer: 'darauf', exp: 'Daily phrase: "Es kommt darauf an" = It depends.', expFa: 'عبارت روزمره: "Es kommt darauf an" یعنی بستگی دارد.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Er ärgert sich ___ (about) den Stau.', answer: 'über', exp: 'Fixed preposition: sich ärgern über + Akkusativ.', expFa: 'حرف اضافه ثابت: sich ärgern über + Akkusativ.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Wir nehmen ___ (in) dem Meeting teil.', answer: 'an', exp: 'Fixed preposition: teilnehmen an + Dativ.', expFa: 'حرف اضافه ثابت: teilnehmen an + Dativ.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Ich bewerbe mich ___ (for) die Stelle.', answer: 'um', exp: 'Fixed preposition: sich bewerben um (a job) + Akkusativ.', expFa: 'حرف اضافه ثابت: sich bewerben um + Akkusativ.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Sie bereitet sich ___ (for) die Prüfung vor.', answer: 'auf', exp: 'Fixed preposition: sich vorbereiten auf + Akkusativ.', expFa: 'حرف اضافه ثابت: sich vorbereiten auf + Akkusativ.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Ich habe mich ___ (for) das rote Auto entschieden.', answer: 'für', exp: 'Fixed preposition: sich entscheiden für + Akkusativ.', expFa: 'حرف اضافه ثابت: sich entscheiden für + Akkusativ.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Sie erinnert sich ___ (of) ihren Urlaub.', answer: 'an', exp: 'Fixed preposition: sich erinnern an + Akkusativ.', expFa: 'حرف اضافه ثابت: sich erinnern an + Akkusativ.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Die Briefe ___ (werden, Präsens) jeden Tag geschickt.', answer: 'werden', exp: 'Plural present passive uses "werden" + Partizip II.', expFa: 'مجهول حال جمع با "werden" ساخته می‌شود.' },
+      { type: 'type', level: 'B1', category: 'Verben', prompt: 'Die Häuser ___ (werden, Präteritum) 2010 gebaut.', answer: 'wurden', exp: 'Plural past passive uses "wurden" + Partizip II.', expFa: 'مجهول گذشته جمع با "wurden" ساخته می‌شود.' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: '___ (instead of) zu lernen, schaut er Filme.', answer: 'Anstatt', exp: '"anstatt ... zu + Infinitiv" means "instead of".', expFa: 'ساختار "anstatt ... zu" یعنی «به جایِ».' },
+      { type: 'type', level: 'B1', category: 'Sätze & Fragen', prompt: 'Er ging, ___ (without) auf Wiedersehen zu sagen.', answer: 'ohne', exp: '"ohne ... zu + Infinitiv" means "without doing".', expFa: 'ساختار "ohne ... zu" یعنی «بدون انجام کاری».' },
+      { type: 'type', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Die Frau, ___ (whose) Auto neu ist, wohnt hier.', answer: 'deren', exp: 'Feminine possessive relative pronoun is "deren".', expFa: 'ضمیر موصولی ملکی مؤنث برابر با "deren" است.' },
+      { type: 'type', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Der Junge, ___ (whose) Ball weg ist, weint.', answer: 'dessen', exp: 'Masculine possessive relative pronoun is "dessen".', expFa: 'ضمیر موصولی ملکی مذکر برابر با "dessen" است.' },
+      { type: 'type', level: 'B1', category: 'Präpositionen', prompt: '___ (during) der Pause trinken wir Kaffee.', answer: 'Während', exp: '"während" (during) takes Genitiv.', expFa: '"während" (در طولِ) حالت Genitiv می‌گیرد.' },
+      { type: 'type', level: 'B1', category: 'Präpositionen', prompt: '___ (outside) der Stadt ist es sehr ruhig.', answer: 'Außerhalb', exp: '"außerhalb" (outside of) takes Genitiv.', expFa: '"außerhalb" (خارج از) حالت Genitiv می‌گیرد.' },
+      { type: 'type', level: 'B1', category: 'Adjektive', prompt: 'Das ___ (kochen, P.I) Wasser ist sehr heiß.', answer: 'kochende', exp: 'Partizip I ("kochende") = actively boiling.', expFa: 'Partizip I ("kochende") یعنی در حال جوشیدن.' },
+
+      // 20 WORD ORDER (Satzbau)
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "zwar ... aber" sentence:', words: ['Zwar', 'regnet', 'es,', 'aber', 'wir', 'gehen', 'raus'], answer: 'Zwar regnet es, aber wir gehen raus', exp: '"Zwar" in Pos 1 triggers inversion; "aber" is Pos 0.', expFa: '"Zwar" در جایگاه ۱ باعث جابه‌جایی می‌شود و "aber" جایگاه ۰ است.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "einerseits ... andererseits" sentence:', words: ['Einerseits', 'ist', 'er', 'nett,', 'andererseits', 'oft', 'spät'], answer: 'Einerseits ist er nett, andererseits oft spät', exp: 'Both "einerseits" and "andererseits" contrast two qualities.', expFa: 'ساختار "einerseits ... andererseits" دو ویژگی را مقایسه می‌کند.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "weder ... noch" sentence:', words: ['Ich', 'habe', 'weder', 'Zeit', 'noch', 'Lust'], answer: 'Ich habe weder Zeit noch Lust', exp: '"weder ... noch" negates both nouns.', expFa: 'ساختار "weder ... noch" هر دو اسم را منفی می‌کند.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "sowohl ... als auch" sentence:', words: ['Er', 'isst', 'sowohl', 'Obst', 'als', 'auch', 'Gemüse'], answer: 'Er isst sowohl Obst als auch Gemüse', exp: '"sowohl ... als auch" means "both ... and".', expFa: 'ساختار "sowohl ... als auch" یعنی «هم ... و هم ...».' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "entweder ... oder" sentence:', words: ['Entweder', 'lernst', 'du', 'oder', 'du', 'fällst', 'durch'], answer: 'Entweder lernst du oder du fällst durch', exp: '"Entweder" in Pos 1 triggers inversion ("lernst du").', expFa: '"Entweder" در جایگاه ۱ باعث جابه‌جایی فعل و فاعل می‌شود.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "je ... desto" sentence:', words: ['Je', 'kälter', 'es', 'ist,', 'desto', 'wärmer', 'ziehe', 'ich', 'mich', 'an'], answer: 'Je kälter es ist, desto wärmer ziehe ich mich an', exp: 'Verb at end after "je"; verb right after comparative after "desto".', expFa: 'فعل در انتهای جمله "je" و بلافاصله بعد از صفت تفضیلی در "desto".' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the "nicht nur ... sondern auch" sentence:', words: ['Sie', 'ist', 'nicht', 'nur', 'klug,', 'sondern', 'auch', 'fleißig'], answer: 'Sie ist nicht nur klug, sondern auch fleißig', exp: 'Always pair "nicht nur" with "sondern auch".', expFa: 'همیشه "nicht nur" را با "sondern auch" جفت کنید.' },
+      { type: 'order', level: 'A1', category: 'Sätze & Fragen', prompt: 'Build the daily phrase ("Gern geschehen"):', words: ['Vielen', 'Dank', 'für', 'deine', 'Hilfe!'], answer: 'Vielen Dank für deine Hilfe!', exp: 'Polite phrase for thanking someone.', expFa: 'عبارت محترمانه برای تشکر کردن.' },
+      { type: 'order', level: 'A2', category: 'Sätze & Fragen', prompt: 'Build the daily phrase ("Das kommt darauf an"):', words: ['Das', 'kommt', 'auf', 'das', 'Wetter', 'an'], answer: 'Das kommt auf das Wetter an', exp: 'Separable verb phrase: "ankommen auf + Akkusativ".', expFa: 'عبارت روزمره با فعل جداشدنی: "ankommen auf".' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the daily phrase ("keine Ahnung"):', words: ['Ich', 'habe', 'leider', 'keine', 'Ahnung'], answer: 'Ich habe leider keine Ahnung', exp: 'Common phrase: "keine Ahnung haben" = to have no idea.', expFa: 'عبارت روزمره: "keine Ahnung haben" یعنی هیچ ایده‌ای نداشتن.' },
+      { type: 'order', level: 'B1', category: 'Sätze & Fragen', prompt: 'Build the daily phrase ("mir egal"):', words: ['Das', 'ist', 'mir', 'völlig', 'egal'], answer: 'Das ist mir völlig egal', exp: 'Common phrase: "Das ist mir egal" = I don\'t care.', expFa: 'عبارت روزمره: "Das ist mir egal" یعنی برام مهم نیست.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the "sich ärgern über" sentence:', words: ['Er', 'ärgert', 'sich', 'über', 'den', 'Stau'], answer: 'Er ärgert sich über den Stau', exp: 'Fixed preposition: sich ärgern über + Akkusativ.', expFa: 'حرف اضافه ثابت: sich ärgern über.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the "teilnehmen an" sentence:', words: ['Sie', 'nimmt', 'an', 'dem', 'Kurs', 'teil'], answer: 'Sie nimmt an dem Kurs teil', exp: 'Separable verb + fixed preposition: teilnehmen an + Dativ.', expFa: 'فعل جداشدنی با حرف اضافه ثابت: teilnehmen an.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the "sich vorbereiten auf" sentence:', words: ['Wir', 'bereiten', 'uns', 'auf', 'die', 'Prüfung', 'vor'], answer: 'Wir bereiten uns auf die Prüfung vor', exp: 'Separable prefix "vor" goes to the very end.', expFa: 'پیشوند جداشدنی "vor" در انتهای جمله می‌آید.' },
+      { type: 'order', level: 'B1', category: 'Verben', prompt: 'Build the plural passive past sentence:', words: ['Die', 'Häuser', 'wurden', '2010', 'gebaut'], answer: 'Die Häuser wurden 2010 gebaut', exp: 'Plural Passiv Präteritum: wurden + Partizip II.', expFa: 'مجهول گذشته جمع: wurden + Partizip II.' },
+      { type: 'order', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Build the "deren" relative clause:', words: ['Die', 'Mutter,', 'deren', 'Kind', 'weint,', 'hilft', 'ihm'], answer: 'Die Mutter, deren Kind weint, hilft ihm', exp: 'Feminine possessive relative pronoun "deren".', expFa: 'ضمیر موصولی ملکی مؤنث "deren".' },
+      { type: 'order', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Build the "dessen" relative clause:', words: ['Der', 'Mann,', 'dessen', 'Auto', 'rot', 'ist,', 'lacht'], answer: 'Der Mann, dessen Auto rot ist, lacht', exp: 'Masculine possessive relative pronoun "dessen".', expFa: 'ضمیر موصولی ملکی مذکر "dessen".' },
+      { type: 'order', level: 'B1', category: 'Präpositionen', prompt: 'Build the "während" Genitiv sentence:', words: ['Während', 'der', 'Pause', 'trinken', 'wir', 'Tee'], answer: 'Während der Pause trinken wir Tee', exp: '"Während der Pause" takes Pos 1, verb "trinken" Pos 2.', expFa: 'عبارت "Während der Pause" جایگاه ۱ و فعل جایگاه ۲ است.' },
+      { type: 'order', level: 'B1', category: 'Präpositionen', prompt: 'Build the "außerhalb" Genitiv sentence:', words: ['Außerhalb', 'der', 'Stadt', 'ist', 'es', 'ruhig'], answer: 'Außerhalb der Stadt ist es ruhig', exp: '"außerhalb" takes Genitiv.', expFa: '"außerhalb" حالت Genitiv می‌گیرد.' },
+      { type: 'order', level: 'B1', category: 'Adjektive', prompt: 'Build the Partizip I boiling water sentence:', words: ['Das', 'kochende', 'Wasser', 'ist', 'sehr', 'heiß'], answer: 'Das kochende Wasser ist sehr heiß', exp: 'Partizip I ("kochende") describes an active, ongoing state.', expFa: 'Partizip I حالت فعال و در حال انجام را نشان می‌دهد.' },
+
+      // 20 ERROR SPOTTING (Fehler finden)
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Zwar', 'es', 'regnet,', 'aber', 'wir', 'gehen', 'raus.'], wrongIndex: 1, fix: 'regnet es', exp: '"Zwar" in Pos 1 triggers inversion: "Zwar regnet es".', expFa: '"Zwar" در جایگاه ۱ باعث جابه‌جایی فعل و فاعل می‌شود.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Sie', 'spricht', 'sowohl', 'Deutsch', 'oder', 'auch', 'Englisch.'], wrongIndex: 4, fix: 'als (sowohl ... als auch)', exp: 'Always pair "sowohl" with "als auch".', expFa: 'همیشه "sowohl" را با "als auch" جفت کنید.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'isst', 'weder', 'Fleisch', 'und', 'Fisch.'], wrongIndex: 4, fix: 'noch (weder ... noch)', exp: 'Always pair "weder" with "noch".', expFa: 'همیشه "weder" را با "noch" جفت کنید.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Entweder', 'du', 'kommst', 'oder', 'ich', 'gehe.'], wrongIndex: 1, fix: 'kommst du', exp: '"Entweder" in Pos 1 triggers inversion: "Entweder kommst du".', expFa: '"Entweder" در جایگاه ۱ باعث جابه‌جایی فعل و فاعل می‌شود.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Je', 'mehr', 'du', 'übst,', 'desto', 'du', 'besser', 'sprichst.'], wrongIndex: 5, fix: 'besser sprichst du', exp: 'After "desto", the comparative and verb come immediately next.', expFa: 'بعد از "desto" صفت تفضیلی و فعل بلافاصله می‌آیند.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Einerseits', 'ist', 'es', 'gut,', 'andererseits', 'es', 'ist', 'teuer.'], wrongIndex: 5, fix: 'ist es', exp: '"andererseits" triggers verb-subject inversion: "ist es".', expFa: '"andererseits" باعث جابه‌جایی فعل و فاعل می‌شود.' },
+      { type: 'error', level: 'B1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'hat', 'nicht', 'nur', 'Zeit,', 'aber', 'auch', 'Geld.'], wrongIndex: 5, fix: 'sondern', exp: 'Always pair "nicht nur" with "sondern auch".', expFa: 'همیشه "nicht nur" را با "sondern auch" جفت کنید.' },
+      { type: 'error', level: 'A1', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wie', 'geht', 'es', 'Sie?'], wrongIndex: 3, fix: 'Ihnen (Dativ)', exp: 'Daily phrase: "Wie geht es Ihnen?" uses Dativ.', expFa: 'عبارت روزمره: "Wie geht es Ihnen?" نیاز به Dativ دارد.' },
+      { type: 'error', level: 'A2', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'habe', 'kein', 'Ahnung,', 'wo', 'er', 'ist.'], wrongIndex: 2, fix: 'keine (die Ahnung)', exp: '"die Ahnung" is feminine → "keine Ahnung".', expFa: '"die Ahnung" مؤنث است → "keine Ahnung".' },
+      { type: 'error', level: 'A2', category: 'Sätze & Fragen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Es', 'tut', 'mich', 'leid,', 'ich', 'bin', 'spät.'], wrongIndex: 2, fix: 'mir (Dativ)', exp: 'Daily phrase: "Es tut mir leid" uses Dativ "mir".', expFa: 'عبارت روزمره: "Es tut mir leid" با Dativ "mir" است.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Er', 'ärgert', 'sich', 'auf', 'den', 'Stau.'], wrongIndex: 3, fix: 'über (ärgern über)', exp: 'Fixed preposition: sich ärgern über + Akkusativ.', expFa: 'حرف اضافه ثابت: sich ärgern über.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Sie', 'nimmt', 'auf', 'dem', 'Kurs', 'teil.'], wrongIndex: 2, fix: 'an (teilnehmen an)', exp: 'Fixed preposition: teilnehmen an + Dativ.', expFa: 'حرف اضافه ثابت: teilnehmen an.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Ich', 'bewerbe', 'mich', 'auf', 'die', 'Stelle.'], wrongIndex: 3, fix: 'um (bewerben um)', exp: 'Fixed preposition: sich bewerben um + Akkusativ.', expFa: 'حرف اضافه ثابت: sich bewerben um.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Wir', 'bereiten', 'uns', 'für', 'die', 'Prüfung', 'vor.'], wrongIndex: 3, fix: 'auf (vorbereiten auf)', exp: 'Fixed preposition: sich vorbereiten auf + Akkusativ.', expFa: 'حرف اضافه ثابت: sich vorbereiten auf.' },
+      { type: 'error', level: 'B1', category: 'Verben', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Die', 'Häuser', 'wurde', '2010', 'gebaut.'], wrongIndex: 2, fix: 'wurden (Plural)', exp: 'Plural subject "Die Häuser" requires "wurden".', expFa: 'فاعل جمع "Die Häuser" نیاز به "wurden" دارد.' },
+      { type: 'error', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Die', 'Mutter,', 'dessen', 'Kind', 'weint,', 'hilft', 'ihm.'], wrongIndex: 2, fix: 'deren (Feminin)', exp: 'Feminine possessive relative pronoun is "deren", not "dessen".', expFa: 'ضمیر موصولی ملکی مؤنث "deren" است نه "dessen".' },
+      { type: 'error', level: 'B1', category: 'Nomen & Pronomen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Der', 'Mann,', 'deren', 'Auto', 'rot', 'ist,', 'lacht.'], wrongIndex: 2, fix: 'dessen (Maskulin)', exp: 'Masculine possessive relative pronoun is "dessen", not "deren".', expFa: 'ضمیر موصولی ملکی مذکر "dessen" است نه "deren".' },
+      { type: 'error', level: 'B1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Während', 'die', 'Pause', 'trinken', 'wir', 'Tee.'], wrongIndex: 1, fix: 'der (Genitiv)', exp: '"während" takes Genitiv: "während der Pause".', expFa: '"während" حالت Genitiv می‌گیرد: "während der Pause".' },
+      { type: 'error', level: 'B1', category: 'Präpositionen', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Außerhalb', 'die', 'Stadt', 'ist', 'es', 'ruhig.'], wrongIndex: 1, fix: 'der (Genitiv)', exp: '"außerhalb" takes Genitiv: "außerhalb der Stadt".', expFa: '"außerhalb" حالت Genitiv می‌گیرد: "außerhalb der Stadt".' },
+      { type: 'error', level: 'B1', category: 'Adjektive', prompt: 'Tap the ONE wrong word in this sentence:', tokens: ['Das', 'gekochte', 'Wasser', 'blubbert', 'im', 'Topf.'], wrongIndex: 1, fix: 'kochende (P.I)', exp: 'Actively boiling water right now uses Partizip I ("kochende").', expFa: 'آبی که هم‌اکنون در حال جوشیدن است با Partizip I ("kochende") بیان می‌شود.' }
     ];
 
-    // Programmatic High-Yield Expansion to reach 500+ total questions
-    (function appendExpansionBank() {
-      const EXTRA_TEMPLATES = [
-        // A1 Typing (trimmed basic conjugation)
-        ['type', 'A1', 'Verben', 'Du ___ (schlafen) sehr lange.', 'schläfst', 'a→ä vowel change in du form.', 'تغییر مصوت a→ä در دوم شخص مفرد (du).'],
-        ['type', 'A1', 'Verben', 'Er ___ (sehen) einen Film.', 'sieht', 'e→ie vowel change in er/sie/es form.', 'تغییر مصوت e→ie در سوم شخص مفرد (er/sie/es).'],
-        ['type', 'A1', 'Nomen & Pronomen', 'Ich kaufe ___ (ein) Apfel. (der Apfel)', 'einen', 'Masculine Akkusativ indefinite article is einen.', 'حرف تعریف نامعین مذکر Akkusativ برابر با einen است.'],
-        ['type', 'A1', 'Nomen & Pronomen', 'Ich habe ___ (kein) Katze. (die Katze)', 'keine', 'Feminine Akkusativ negation is keine.', 'منفی‌ساز مؤنث Akkusativ برابر با keine است.'],
-        ['type', 'A1', 'Präpositionen', 'Der Kurs ist ___ (on) Dienstag.', 'am', 'Use "am" for days of the week.', 'برای روزهای هفته از "am" استفاده می‌کنیم.'],
-        ['type', 'A1', 'Präpositionen', 'Der Film beginnt ___ (at) 20 Uhr.', 'um', 'Use "um" for clock times.', 'برای ساعت‌ها از "um" استفاده می‌کنیم.'],
-        ['type', 'A1', 'Präpositionen', '___ (in) Januar ist es kalt.', 'Im', 'Use "im" for months.', 'برای ماه‌ها از "im" استفاده می‌کنیم.'],
-        ['type', 'A1', 'Präpositionen', 'Das Geschäft ist ___ (from) 9 bis 18 Uhr offen.', 'von', 'Time span uses "von ... bis".', 'بازه زمانی با "von ... bis" بیان می‌شود.'],
-
-        // A2 Typing
-        ['type', 'A2', 'Verben', 'Ich ___ (haben, Präteritum) keine Zeit.', 'hatte', 'Spoken past of haben uses Präteritum: hatte.', 'گذشته محاوره‌ای haben برابر با hatte است.'],
-        ['type', 'A2', 'Verben', 'Wir ___ (sein, Präteritum) im Kino.', 'waren', 'Präteritum of sein for wir is waren.', 'ماضی ساده sein برای wir برابر با waren است.'],
-        ['type', 'A2', 'Verben', 'Er ___ (können, Präteritum) nicht kommen.', 'konnte', 'Modal verbs drop umlaut in Präteritum.', 'افعال وجهی در Präteritum اوملات ندارند.'],
-        ['type', 'A2', 'Verben', 'Wir haben Pizza ___ (bestellen, P.II).', 'bestellt', 'Inseparable prefix be- takes no ge-.', 'پیشوند جدانشدنی be- پیشوند ge- نمی‌گیرد.'],
-        ['type', 'A2', 'Verben', 'Er ist nach Hause ___ (gehen, P.II).', 'gegangen', 'Irregular Partizip II of gehen is gegangen.', 'شکل بی‌قاعده Partizip II فعل gehen برابر با gegangen است.'],
-        ['type', 'A2', 'Verben', 'Wir sind nach Wien ___ (fliegen, P.II).', 'geflogen', 'Irregular Partizip II of fliegen is geflogen.', 'شکل بی‌قاعده Partizip II فعل fliegen برابر با geflogen است.'],
-        ['type', 'A2', 'Nomen & Pronomen', 'Das Auto gehört ___ (der) Mann.', 'dem', 'gehören takes Dativ masculine: dem.', 'فعل gehören حالت Dativ مذکر می‌گیرد: dem.'],
-        ['type', 'A2', 'Nomen & Pronomen', 'Die Hose passt ___ (ich) gut.', 'mir', 'passen takes Dativ: mir.', 'فعل passen حالت Dativ می‌گیرد: mir.'],
-        ['type', 'A2', 'Nomen & Pronomen', 'Ich danke ___ (Sie) sehr!', 'Ihnen', 'danken takes Dativ formal: Ihnen.', 'فعل danken برای Sie محترمانه برابر با Ihnen است.'],
-        ['type', 'A2', 'Nomen & Pronomen', 'Er antwortet ___ (die) Frau.', 'der', 'antworten takes Dativ feminine: der.', 'فعل antworten حالت Dativ مؤنث می‌گیرد: der.'],
-        ['type', 'A2', 'Adjektive', 'Das ist ein ___ (gut) Film.', 'guter', 'Masculine Nominativ after ein takes -er.', 'مذکر Nominativ بعد از ein پایانه -er می‌گیرد.'],
-        ['type', 'A2', 'Adjektive', 'Das ist eine ___ (schön) Stadt.', 'schöne', 'Feminine Nominativ after eine takes -e.', 'مؤنث Nominativ بعد از eine پایانه -e می‌گیرد.'],
-
-        // B1 Typing
-        ['type', 'B1', 'Verben', 'Das Buch ___ (werden, Präteritum) übersetzt.', 'wurde', 'Passiv Präteritum uses wurde + P.II.', 'مجهول گذشته با wurde + P.II ساخته می‌شود.'],
-        ['type', 'B1', 'Verben', 'Die Briefe ___ (werden, Präsens) verschickt.', 'werden', 'Passiv Präsens plural uses werden.', 'مجهول حال جمع با werden ساخته می‌شود.'],
-        ['type', 'B1', 'Verben', 'Du ___ (müssen, Konj. II) mehr üben.', 'müsstest', 'Konjunktiv II of müssen for du is müsstest.', 'شکل Konjunktiv II فعل müssen برای du برابر با müsstest است.'],
-        ['type', 'B1', 'Verben', 'Sie hat sich ___ (auf) die Prüfung vorbereitet.', 'auf', 'Fixed preposition: sich vorbereiten auf + AKK.', 'حرف اضافه ثابت: sich vorbereiten auf + AKK.'],
-        ['type', 'B1', 'Verben', 'Er beschwert sich ___ (über) den Lärm.', 'über', 'Fixed preposition: sich beschweren über + AKK.', 'حرف اضافه ثابت: sich beschweren über + AKK.'],
-        ['type', 'B1', 'Verben', 'Ich habe Angst ___ (vor) Spinnen.', 'vor', 'Fixed preposition: Angst haben vor + DAT.', 'حرف اضافه ثابت: Angst haben vor + DAT.'],
-        ['type', 'B1', 'Sätze & Fragen', 'Ich frage mich, ___ (if/whether) das stimmt.', 'ob', 'Indirect Yes/No question uses ob.', 'سوال غیرمستقیم بله/خیر با ob است.'],
-        ['type', 'B1', 'Nomen & Pronomen', 'Die Farbe ___ (das) Autos ist rot.', 'des', 'Neuter Genitiv uses des + -s.', 'حالت Genitiv خنثی با des + -s است.'],
-        ['type', 'B1', 'Nomen & Pronomen', 'Das ist das Spielzeug ___ (die) Kinder.', 'der', 'Plural Genitiv uses der.', 'حالت Genitiv جمع با der است.'],
-        ['type', 'B1', 'Nomen & Pronomen', 'Ich spreche mit dem ___ (Herr, n-Dekl.).', 'Herrn', 'n-Deklination singular of Herr is Herrn.', 'شکل N-Deklination مفرد کلمه Herr برابر با Herrn است.'],
-        ['type', 'B1', 'Präpositionen', '___ (outside) der Stadt ist es ruhig.', 'Außerhalb', 'außerhalb takes Genitiv.', 'حرف اضافه außerhalb حالت Genitiv می‌گیرد.'],
-        ['type', 'B1', 'Präpositionen', '___ (within) eines Monats ist es fertig.', 'Innerhalb', 'innerhalb takes Genitiv.', 'حرف اضافه innerhalb حالت Genitiv می‌گیرد.'],
-        ['type', 'B1', 'Präpositionen', '___ (during) des Unterrichts bitte leise sein.', 'Während', 'während takes Genitiv.', 'حرف اضافه während حالت Genitiv می‌گیرد.'],
-        ['type', 'B1', 'Adjektive', 'Er isst gern ___ (warm, AKK) Suppe.', 'warme', 'No article, feminine Akkusativ takes -e.', 'بدون حرف تعریف، مؤنث Akkusativ پایانه -e می‌گیرد.'],
-        ['type', 'B1', 'Adjektive', 'Mit ___ (gut, DAT) Laune geht alles.', 'guter', 'No article, feminine Dativ takes -er.', 'بدون حرف تعریف، مؤنث Dativ پایانه -er می‌گیرد.']
-      ];
-
-      // Add the curated typing items above
-      EXTRA_TEMPLATES.forEach(([type, level, category, prompt, answer, exp, expFa]) => {
-        EXTRA_EXERCISES.push({ type, level, category, prompt, answer, exp, expFa });
-      });
-
-      // Balanced NEW Word Order (Satzbau) Exercises
-      const NEW_ORDER_SEEDS = [
-        ['A2', 'Verben', 'Build the Perfekt sentence (inseparable verb):', ['Ich', 'habe', 'die', 'Rechnung', 'schon', 'bezahlt'], 'Ich habe die Rechnung schon bezahlt', 'Inseparable prefix be- takes no ge- and sits at the end.', 'پیشوند جدانشدنی be- پیشوند ge- نمی‌گیرد و در انتها می‌آید.'],
-        ['A2', 'Sätze & Fragen', 'Build the "obwohl" clause:', ['Obwohl', 'es', 'regnet,', 'gehen', 'wir', 'spazieren'], 'Obwohl es regnet, gehen wir spazieren', '"Obwohl" kicks "regnet" to the end; main clause starts with "gehen".', '"Obwohl" فعل را به انتها می‌فرستد و جمله اصلی با "gehen" شروع می‌شود.'],
-        ['A2', 'Sätze & Fragen', 'Build the "deshalb" sentence:', ['Es', 'ist', 'kalt,', 'deshalb', 'bleibe', 'ich', 'drinnen'], 'Es ist kalt, deshalb bleibe ich drinnen', '"deshalb" (Pos 1) inverts verb and subject.', '"deshalb" (جایگاه ۱) فعل و فاعل را جابه‌جا می‌کند.'],
-        ['A2', 'Nomen & Pronomen', 'Build the Dativ verb sentence:', ['Die', 'neue', 'Jacke', 'gefällt', 'mir', 'sehr', 'gut'], 'Die neue Jacke gefällt mir sehr gut', '"gefallen" takes Dativ ("mir") directly after the verb.', 'فعل "gefallen" بلافاصله مفعول Dativ ("mir") می‌گیرد.'],
-        ['A2', 'Präpositionen', 'Build the static Wechselpräposition sentence:', ['Die', 'Lampe', 'hängt', 'über', 'dem', 'großen', 'Tisch'], 'Die Lampe hängt über dem großen Tisch', 'Static location ("Wo?") uses Dativ: über dem großen Tisch.', 'مکان ثابت ("Wo?") حالت Dativ می‌گیرد.'],
-        ['A2', 'Präpositionen', 'Build the "vor + Dativ" sentence:', ['Vor', 'einem', 'Jahr', 'bin', 'ich', 'hierher', 'gezogen'], 'Vor einem Jahr bin ich hierher gezogen', '"Vor einem Jahr" is Pos 1, so "bin" stays in Pos 2.', 'عبارت زمانی در جایگاه ۱ است، پس "bin" در جایگاه ۲ می‌ماند.'],
-        ['B1', 'Verben', 'Build the Konjunktiv II polite request:', ['Könnten', 'Sie', 'mir', 'bitte', 'kurz', 'helfen?'], 'Könnten Sie mir bitte kurz helfen?', 'Polite request with "Könnten" in Pos 1 and infinitive at the end.', 'درخواست مودبانه با "Könnten" در جایگاه ۱ و مصدر در انتها.'],
-        ['B1', 'Verben', 'Build the Zustandspassiv sentence:', ['Das', 'Geschäft', 'ist', 'heute', 'schon', 'geschlossen'], 'Das Geschäft ist heute schon geschlossen', 'Zustandspassiv uses "sein" + Partizip II.', 'مجهول حالت با "sein" + Partizip II ساخته می‌شود.'],
-        ['B1', 'Verben', 'Build the Konjunktiv II past sentence:', ['Wenn', 'ich', 'Zeit', 'gehabt', 'hätte,', 'wäre', 'ich', 'gekommen'], 'Wenn ich Zeit gehabt hätte, wäre ich gekommen', 'Unreal past uses "hätte/wäre + P.II" in both clauses.', 'گذشته غیرواقعی با "hätte/wäre + P.II" در هر دو جمله.'],
-        ['B1', 'Verben', 'Build the "sich lassen" sentence:', ['Das', 'Problem', 'lässt', 'sich', 'leicht', 'lösen'], 'Das Problem lässt sich leicht lösen', '"sich lassen + Infinitiv" expresses possibility.', 'ساختار "sich lassen + مصدر" امکان انجام کار را نشان می‌دهد.'],
-        ['B1', 'Verben', 'Build the Perfekt with "lassen":', ['Er', 'hat', 'sich', 'die', 'Haare', 'schneiden', 'lassen'], 'Er hat sich die Haare schneiden lassen', 'Double infinitive ("schneiden lassen") sits at the very end.', 'دو مصدر ("schneiden lassen") در انتهای جمله می‌آیند.'],
-        ['B1', 'Sätze & Fragen', 'Build the possessive relative clause:', ['Der', 'Mann,', 'dessen', 'Auto', 'dort', 'steht,', 'ist', 'Arzt'], 'Der Mann, dessen Auto dort steht, ist Arzt', '"dessen" introduces the relative clause; "steht" goes to the end.', 'ضمیر "dessen" جمله موصولی را می‌سازد و فعل به انتها می‌رود.'],
-        ['B1', 'Sätze & Fragen', 'Build the prepositional relative clause:', ['Die', 'Stadt,', 'in', 'der', 'ich', 'wohne,', 'ist', 'laut'], 'Die Stadt, in der ich wohne, ist laut', '"in der" (Dativ fem.) introduces the clause with "wohne" at the end.', 'حرف اضافه + ضمیر موصولی "in der" و فعل در انتها.'],
-        ['B1', 'Sätze & Fragen', 'Build the "bevor" clause:', ['Bevor', 'du', 'gehst,', 'mach', 'das', 'Licht', 'aus'], 'Bevor du gehst, mach das Licht aus', '"Bevor" sends "gehst" to the end; imperative starts the main clause.', '"Bevor" فعل را به انتها می‌فرستد و جمله اصلی با امر شروع می‌شود.'],
-        ['B1', 'Sätze & Fragen', 'Build the "nicht nur ... sondern auch" sentence:', ['Es', 'ist', 'nicht', 'nur', 'teuer,', 'sondern', 'auch', 'schlecht'], 'Es ist nicht nur teuer, sondern auch schlecht', 'Pair "nicht nur" directly with "sondern auch".', 'جفت "nicht nur ... sondern auch".'],
-        ['B1', 'Sätze & Fragen', 'Build the "entweder ... oder" sentence:', ['Entweder', 'wir', 'gehen', 'raus', 'oder', 'wir', 'bleiben', 'hier'], 'Entweder wir gehen raus oder wir bleiben hier', '"entweder ... oder" links two main clauses.', 'ساختار "entweder ... oder" دو جمله را به هم وصل می‌کند.'],
-        ['B1', 'Nomen & Pronomen', 'Build the n-Deklination Genitiv sentence:', ['Ich', 'kenne', 'den', 'Namen', 'des', 'Kunden'], 'Ich kenne den Namen des Kunden', 'Both "Name" and "Kunde" follow n-Deklination.', 'هر دو اسم "Name" و "Kunde" از N-Deklination پیروی می‌کنند.'],
-        ['B1', 'Präpositionen', 'Build the "innerhalb" sentence:', ['Innerhalb', 'einer', 'Woche', 'ist', 'alles', 'fertig'], 'Innerhalb einer Woche ist alles fertig', '"Innerhalb" takes Genitiv and triggers V2 inversion.', '"Innerhalb" حالت Genitiv می‌گیرد.'],
-        ['B1', 'Adjektive', 'Build the Partizip I sentence:', ['Das', 'schlafende', 'Kind', 'liegt', 'im', 'Bett'], 'Das schlafende Kind liegt im Bett', 'Partizip I ("schlafende") sits before the noun.', 'وجه وصفی "schlafende" قبل از اسم می‌آید.'],
-        ['B1', 'Adjektive', 'Build the Partizip II sentence:', ['Die', 'gelöste', 'Aufgabe', 'war', 'sehr', 'schwer'], 'Die gelöste Aufgabe war sehr schwer', 'Partizip II ("gelöste") describes a completed state.', 'وجه وصفی "gelöste" وضعیت تمام‌شده را توصیف می‌کند.']
-      ];
-      NEW_ORDER_SEEDS.forEach(([level, category, prompt, words, answer, exp, expFa]) => {
-        EXTRA_EXERCISES.push({ type: 'order', level, category, prompt, words, answer, exp, expFa });
-      });
-
-      // Balanced NEW Error Spotting (Fehler finden) Exercises
-      const NEW_ERROR_SEEDS = [
-        ['A2', 'Verben', ['Gestern', 'bin', 'ich', 'leider', 'krank', 'gewesen.'], 1, 'war (Präteritum)', 'In spoken German, prefer Präteritum ("war") for "sein".', 'در آلمانی محاوره‌ای برای "sein" از "war" استفاده می‌شود.'],
-        ['A2', 'Verben', ['Er', 'hat', 'sich', 'gestern', 'ein', 'Auto', 'gekauft.'], -1, '', '', ''], // skipped below
-        ['A2', 'Verben', ['Du', 'brauchst', 'nicht', 'so', 'laut', 'sprechen.'], 5, 'zu sprechen', '"nicht brauchen" always requires "zu + Infinitiv".', 'فعل "nicht brauchen" همیشه به "zu + مصدر" نیاز دارد.'],
-        ['A2', 'Verben', ['Sie', 'ist', 'gestern', 'früh', 'geinschlafen.'], 4, 'eingeschlafen', 'In separable verbs, "ge-" goes between prefix and stem.', 'در افعال جداشدنی "ge-" بین پیشوند و ریشه می‌آید.'],
-        ['A2', 'Sätze & Fragen', ['Obwohl', 'es', 'kalt', 'ist,', 'ich', 'gehe', 'raus.'], 4, 'gehe ich', 'Subordinate clause takes Pos 1, so verb "gehe" comes next.', 'جمله پیرو جایگاه ۱ است، پس فعل "gehe" بلافاصله می‌آید.'],
-        ['A2', 'Sätze & Fragen', ['Ich', 'lerne', 'viel,', 'weil', 'will', 'ich', 'bestehen.'], 4, 'ich bestehen will', '"weil" kicks the conjugated verb "will" to the end.', '"weil" فعل صرف‌شده را به انتهای جمله می‌فرستد.'],
-        ['A2', 'Nomen & Pronomen', ['Der', 'Kellner', 'bringt', 'den', 'Gast', 'die', 'Suppe.'], 3, 'dem Gast (Dativ)', 'The recipient (person) is Dativ: "dem Gast".', 'شخص دریافت‌کننده همیشه در حالت Dativ است: "dem Gast".'],
-        ['A2', 'Nomen & Pronomen', ['Wie', 'schmeckt', 'dich', 'der', 'Kuchen?'], 2, 'dir (Dativ)', '"schmecken" always takes Dativ: "dir".', 'فعل "schmecken" همیشه حالت Dativ می‌گیرد: "dir".'],
-        ['A2', 'Präpositionen', ['Sie', 'wohnt', 'vor', 'zwei', 'Jahren', 'in', 'Köln.'], 2, 'seit (ongoing)', 'Use "seit" for ongoing actions; "vor" means "ago".', 'برای کار ادامه‌دار از "seit" استفاده کنید.'],
-        ['A2', 'Präpositionen', ['Er', 'fährt', 'zu', 'Berlin.'], 2, 'nach Berlin', 'Cities without an article always take "nach".', 'برای شهرهای بدون حرف تعریف از "nach" استفاده می‌کنیم.'],
-        ['A2', 'Adjektive', ['Das', 'ist', 'mein', 'gut', 'Freund.'], 3, 'guter', 'Masculine Nominativ after "mein" takes "-er".', 'مذکر Nominativ بعد از "mein" پایانه "-er" می‌گیرد.'],
-        ['A2', 'Adjektive', ['Er', 'ist', 'genauso', 'groß', 'als', 'sein', 'Bruder.'], 4, 'wie', 'Equality comparisons always use "(so) ... wie".', 'مقایسه برابری همیشه با "wie" است.'],
-        ['B1', 'Verben', ['Das', 'Haus', 'hat', '1995', 'gebaut.'], 2, 'wurde (Passiv Präteritum)', 'Past passive uses "wurde" + Partizip II.', 'مجهول گذشته با "wurde" + Partizip II است.'],
-        ['B1', 'Verben', ['Er', 'lässt', 'sein', 'Fahrrad', 'zu', 'reparieren.'], 4, 'reparieren (no "zu")', '"lassen" takes an infinitive WITHOUT "zu".', 'فعل "lassen" مصدر بدون "zu" می‌گیرد.'],
-        ['B1', 'Verben', ['Ich', 'würde', 'gern', 'ein', 'Haus', 'haben.'], 1, 'hätte', 'Always use "hätte" directly instead of "würde haben".', 'همیشه به جای "würde haben" مستقیماً از "hätte" استفاده کنید.'],
-        ['B1', 'Sätze & Fragen', ['Der', 'Mann,', 'der', 'Auto', 'dort', 'steht,', 'ist', 'Arzt.'], 2, 'dessen', 'Possessive relative pronoun for masculine is "dessen".', 'ضمیر موصولی ملکی مذکر برابر با "dessen" است.'],
-        ['B1', 'Sätze & Fragen', ['Anstatt', 'lernen,', 'spielt', 'er', 'den', 'ganzen', 'Tag.'], 1, 'zu lernen', '"anstatt ... zu + Infinitiv" requires "zu".', 'ساختار "anstatt ... zu" نیاز به "zu" دارد.'],
-        ['B1', 'Sätze & Fragen', ['Je', 'mehr', 'du', 'übst,', 'um', 'besser', 'sprichst', 'du.'], 4, 'desto (or umso)', 'Pair "je" with "desto" or "umso".', 'جفت "je" برابر با "desto" است.'],
-        ['B1', 'Nomen & Pronomen', ['Ich', 'habe', 'etwas', 'interessant', 'gehört.'], 3, 'Interessantes', 'After "etwas", nominalized adjectives are capitalized + "-es".', 'بعد از "etwas" صفت اسمی‌شده با حرف بزرگ و "-es" می‌آید.'],
-        ['B1', 'Präpositionen', ['Während', 'dem', 'Unterricht', 'soll', 'man', 'ruhig', 'sein.'], 1, 'des Unterrichts', '"während" takes the Genitiv case.', 'حرف اضافه "während" حالت Genitiv می‌گیرد.'],
-        ['B1', 'Adjektive', ['Mit', 'heiß', 'Wasser', 'schmeckt', 'der', 'Tee', 'besser.'], 1, 'heißem', 'Neuter Dativ without an article takes "-em".', 'خنثی Dativ بدون حرف تعریف پایانه "-em" می‌گیرد.']
-      ];
-      NEW_ERROR_SEEDS.forEach(([level, category, tokens, wrongIndex, fix, exp, expFa]) => {
-        if (wrongIndex < 0) return;
-        EXTRA_EXERCISES.push({
-          type: 'error', level, category,
-          prompt: 'Tap the ONE wrong word in this sentence:',
-          tokens, wrongIndex, fix, exp, expFa
-        });
-      });
-
-      const GEN_PREP_SEEDS = [
-        ['trotz', 'der Regen', 'des'], ['trotz', 'die Kälte', 'der'], ['trotz', 'das Wetter', 'des'],
-        ['wegen', 'der Stau', 'des'], ['wegen', 'die Arbeit', 'der'], ['wegen', 'das Problem', 'des'],
-        ['während', 'der Film', 'des'], ['während', 'die Pause', 'der'], ['während', 'das Spiel', 'des'],
-        ['innerhalb', 'der Monat', 'des'], ['innerhalb', 'die Woche', 'der'], ['innerhalb', 'das Jahr', 'des'],
-        ['außerhalb', 'der Ort', 'des'], ['außerhalb', 'die Stadt', 'der'], ['außerhalb', 'das Haus', 'des']
-      ];
-      GEN_PREP_SEEDS.forEach(([prep, np, art]) => {
-        QUIZ_BANK.push({
-          level: 'B1', category: 'Präpositionen',
-          prompt: `${prep} ___ ${np.split(' ')[1]} (Genitiv)`,
-          options: ['des', 'der', 'dem', 'den'],
-          answer: ['des', 'der', 'dem', 'den'].indexOf(art),
-          exp: `"${prep}" takes Genitiv: "${art}".`
-        });
-        QUIZ_EXP_FA.push(`حرف اضافه "${prep}" حالت Genitiv می‌گیرد: "${art}".`);
-      });
-
-      const ADJ_END_SEEDS = [
-        ['der', 'gut', 'Mann', 'gute', 'A2'], ['die', 'gut', 'Frau', 'gute', 'A2'], ['das', 'gut', 'Kind', 'gute', 'A2'],
-        ['den', 'gut', 'Mann', 'guten', 'A2'], ['dem', 'gut', 'Mann', 'guten', 'A2'], ['der', 'gut', 'Frau', 'guten', 'A2'],
-        ['ein', 'neu', 'Tisch', 'neuer', 'A2'], ['eine', 'neu', 'Lampe', 'neue', 'A2'], ['ein', 'neu', 'Auto', 'neues', 'A2'],
-        ['einen', 'neu', 'Tisch', 'neuen', 'A2'], ['einem', 'neu', 'Tisch', 'neuen', 'A2'], ['einer', 'neu', 'Lampe', 'neuen', 'A2'],
-        ['', 'kalt', 'Kaffee (AKK)', 'kalten', 'B1'], ['', 'frisch', 'Milch (AKK)', 'frische', 'B1'], ['', 'warm', 'Brot (AKK)', 'warmes', 'B1'],
-        ['', 'heiß', 'Wasser (DAT)', 'heißem', 'B1'], ['', 'gut', 'Laune (DAT)', 'guter', 'B1'], ['', 'stark', 'Tee (DAT)', 'starkem', 'B1']
-      ];
-      ADJ_END_SEEDS.forEach(([art, adj, noun, ans, lvl]) => {
-        const prefix = art ? `${art} ` : '';
-        EXTRA_EXERCISES.push({
-          type: 'type', level: lvl, category: 'Adjektive',
-          prompt: `${prefix}___ (${adj}) ${noun}`,
-          answer: ans,
-          exp: `The correct adjective ending here is "${ans}".`,
-          expFa: `پایانه صحیح صفت در اینجا "${ans}" است.`
-        });
-      });
-
-      const PRAET_SEEDS = [
-        ['sein', 'ich', 'war'], ['sein', 'wir', 'waren'],
-        ['haben', 'ich', 'hatte'], ['haben', 'wir', 'hatten'],
-        ['können', 'ich', 'konnte'], ['müssen', 'ich', 'musste'], ['dürfen', 'ich', 'durfte'],
-        ['gehen', 'er', 'ging'], ['kommen', 'er', 'kam'], ['sehen', 'er', 'sah'],
-        ['geben', 'er', 'gab'], ['nehmen', 'er', 'nahm'], ['fahren', 'er', 'fuhr'], ['schreiben', 'er', 'schrieb']
-      ];
-      PRAET_SEEDS.forEach(([inf, pron, ans]) => {
-        EXTRA_EXERCISES.push({
-          type: 'type', level: 'B1', category: 'Verben',
-          prompt: `Präteritum: ${pron} ___ (${inf})`,
-          answer: ans,
-          exp: `Präteritum of "${inf}" for ${pron} is "${ans}".`,
-          expFa: `ماضی ساده (Präteritum) فعل "${inf}" برای ${pron} برابر با "${ans}" است.`
-        });
-      });
-    })();
-
     // =========================================================================
-    // 3. STATE & LOCALSTORAGE
+    // 3. STATE MANAGEMENT & PERSISTENCE
     // =========================================================================
-    const STORAGE_KEY = 'grammatiklab_state_v1';
     const LEVELS = ['All', 'A1', 'A2', 'B1'];
     const CATEGORIES = ['All', 'Verben', 'Sätze & Fragen', 'Nomen & Pronomen', 'Präpositionen', 'Adjektive', 'Wortbildung'];
-    const EXERCISE_TYPES = [
-      { id: 'All', label: 'All Types' },
-      { id: 'mcq', label: 'Multiple Choice' },
-      { id: 'type', label: 'Typing' },
-      { id: 'order', label: 'Word Order' },
-      { id: 'error', label: 'Find Error' },
-    ];
-    const TYPE_LABELS = {
+    const QUIZ_TYPES = ['mcq', 'type', 'order', 'error'];
+    const QUIZ_TYPE_LABELS = {
       mcq: 'MCQ',
       type: 'Typing',
       order: 'Word Order',
-      error: 'Find Error',
+      error: 'Find Error'
     };
+    const STORAGE_KEY = 'grammatiklab_v1';
 
     let state = {
-      theme: 'dark',
-      levels: [],      // Empty array = All levels selected
-      categories: [],  // Empty array = All categories selected
+      view: 'learn',
+      level: 'All',
+      category: 'All',
       search: '',
-      completedIds: [],
-      expandedIds: ['v-praesens'],
-      streak: 1,
-      lastVisit: new Date().toDateString(),
+      expandedIds: new Set(['v-praesens', 's-wortstellung']),
+      completedIds: new Set(),
+      streak: { count: 0, lastDate: null },
+      quizLevel: 'All',
+      quizCats: new Set(), // empty = All categories
+      quizTypes: new Set(), // empty = All exercise types
+      quizOrder: 'ordered', // 'ordered' (Easy→Hard) or 'shuffle' (Random)
       quizHistory: [],
-      quizOrder: 'ordered', // 'ordered' (Easy -> Hard A1->B1) or 'shuffle'
+      theme: 'dark',
+      savedQuiz: null
     };
 
-    // Quiz session runtime state
-    let quizLevels = [];     // Empty array = All levels selected
-    let quizCategories = []; // Empty array = All categories selected
-    let quizTypes = [];      // Empty array = All exercise types selected
-    let quizPool = [];
-    let quizIndex = 0;
-    let quizScore = 0;
-    let quizWrong = [];
-    let quizAnswered = false;
-    let orderSelected = [];  // Selected word indices for Word Order exercises
-    let orderShuffled = [];  // Scrambled words list for Word Order exercises
+    let activeQuiz = {
+      questions: [],
+      index: 0,
+      score: 0,
+      wrongQuestions: [],
+      answered: false
+    };
 
     function loadState() {
       try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY));
-        if (saved) state = { ...state, ...saved };
-      } catch (e) {}
-      // Migrate legacy single-select fields if present
-      if (!Array.isArray(state.levels)) state.levels = [];
-      if (!Array.isArray(state.categories)) state.categories = [];
-      if (state.quizOrder !== 'ordered' && state.quizOrder !== 'shuffle') state.quizOrder = 'ordered';
-      // Sync initial quiz filters with saved study filters
-      quizLevels = [...state.levels];
-      quizCategories = [...state.categories];
-      // Update streak if visiting on a new day
-      const today = new Date().toDateString();
-      if (state.lastVisit !== today) {
-        const yesterday = new Date(Date.now() - 86400000).toDateString();
-        state.streak = state.lastVisit === yesterday ? (state.streak || 0) + 1 : 1;
-        state.lastVisit = today;
-        saveState();
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed.view === 'learn' || parsed.view === 'quiz') state.view = parsed.view;
+        if (parsed.level) state.level = parsed.level;
+        if (parsed.category) state.category = parsed.category;
+        if (Array.isArray(parsed.expandedIds)) state.expandedIds = new Set(parsed.expandedIds);
+        if (Array.isArray(parsed.completedIds)) state.completedIds = new Set(parsed.completedIds);
+        if (parsed.streak) state.streak = parsed.streak;
+        if (parsed.quizLevel) state.quizLevel = parsed.quizLevel;
+        if (Array.isArray(parsed.quizCats)) state.quizCats = new Set(parsed.quizCats);
+        if (Array.isArray(parsed.quizTypes)) state.quizTypes = new Set(parsed.quizTypes);
+        if (Array.isArray(parsed.quizHistory)) state.quizHistory = parsed.quizHistory;
+        if (parsed.quizOrder === 'ordered' || parsed.quizOrder === 'shuffle') state.quizOrder = parsed.quizOrder;
+        if (parsed.theme === 'light' || parsed.theme === 'dark') state.theme = parsed.theme;
+        if (parsed.savedQuiz && Array.isArray(parsed.savedQuiz.questions) && parsed.savedQuiz.questions.length > 0) {
+          state.savedQuiz = parsed.savedQuiz;
+        }
+      } catch (e) {
+        console.warn('Could not load saved state', e);
       }
-      applyTheme();
     }
 
     function saveState() {
-      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({
+          view: state.view,
+          level: state.level,
+          category: state.category,
+          expandedIds: Array.from(state.expandedIds),
+          completedIds: Array.from(state.completedIds),
+          streak: state.streak,
+          quizLevel: state.quizLevel,
+          quizCats: Array.from(state.quizCats),
+          quizTypes: Array.from(state.quizTypes),
+          quizHistory: state.quizHistory.slice(0, 8),
+          quizOrder: state.quizOrder,
+          theme: state.theme,
+          savedQuiz: state.savedQuiz
+        }));
+      } catch (e) {
+        console.warn('Could not save state', e);
+      }
     }
 
-    function tr(key, ...args) {
-      const dict = UI_STRINGS.en;
-      const val = dict[key];
-      return typeof val === 'function' ? val(...args) : val;
+    function saveActiveQuizSession() {
+      if (activeQuiz.questions && activeQuiz.questions.length > 0) {
+        state.savedQuiz = {
+          questions: activeQuiz.questions,
+          index: activeQuiz.index,
+          score: activeQuiz.score,
+          wrongQuestions: activeQuiz.wrongQuestions
+        };
+      } else {
+        state.savedQuiz = null;
+      }
+      saveState();
     }
 
-    function showToast(msg) {
-      const t = document.getElementById('toast');
-      t.textContent = msg;
-      t.classList.remove('hidden');
-      clearTimeout(window._toastTimer);
-      window._toastTimer = setTimeout(() => t.classList.add('hidden'), 2200);
-    }
-
-    // =========================================================================
-    // 4. THEME, NAVIGATION & HEADER STATS
-    // =========================================================================
     function applyTheme() {
-      const html = document.documentElement;
-      if (state.theme === 'dark') html.classList.add('dark');
-      else html.classList.remove('dark');
+      if (state.theme === 'dark') {
+        document.documentElement.classList.add('dark');
+      } else {
+        document.documentElement.classList.remove('dark');
+      }
     }
 
     function toggleTheme() {
       state.theme = state.theme === 'dark' ? 'light' : 'dark';
-      saveState();
       applyTheme();
-    }
-
-    function switchView(view) {
-      const isLearn = view === 'learn';
-      document.getElementById('view-learn').classList.toggle('hidden', !isLearn);
-      document.getElementById('view-quiz').classList.toggle('hidden', isLearn);
-
-      const learnTab = document.getElementById('tab-learn');
-      const quizTab = document.getElementById('tab-quiz');
-      const activeCls = ['bg-white', 'dark:bg-slate-900', 'text-indigo-600', 'dark:text-indigo-400', 'shadow-sm'];
-      const inactiveCls = ['text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-slate-100'];
-
-      activeCls.forEach(c => {
-        learnTab.classList.toggle(c, isLearn);
-        quizTab.classList.toggle(c, !isLearn);
-      });
-      inactiveCls.forEach(c => {
-        learnTab.classList.toggle(c, !isLearn);
-        quizTab.classList.toggle(c, isLearn);
-      });
-
-      if (!isLearn) {
-        document.getElementById('quiz-setup').classList.remove('hidden');
-        document.getElementById('quiz-active').classList.add('hidden');
-        document.getElementById('quiz-results').classList.add('hidden');
-        renderQuizSetup();
-      }
-    }
-
-    function renderHeaderStats() {
-      document.getElementById('streak-count').textContent = state.streak || 1;
-      document.getElementById('total-progress-text').textContent = `${state.completedIds.length}/${TOPICS.length}`;
-    }
-
-    function resetAllProgress() {
-      state.completedIds = [];
-      state.quizHistory = [];
-      state.streak = 1;
       saveState();
-      renderHeaderStats();
-      renderLevelTabs();
-      renderTopics();
-      showToast(tr('toastCleared'));
     }
 
-    // =========================================================================
-    // 5. LEARN VIEW (FILTERS, SEARCH, TOPIC CARDS)
-    // =========================================================================
-    function levelBadgeClass(level) {
-      if (level === 'A1') return 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30';
-      if (level === 'A2') return 'bg-sky-500/15 text-sky-700 dark:text-sky-400 border-sky-500/30';
-      return 'bg-violet-500/15 text-violet-700 dark:text-violet-400 border-violet-500/30';
-    }
-
-    function caseBadgeClass(b) {
-      return `badge-${b.toLowerCase()}`;
-    }
-
-    function getFilteredTopics() {
-      const q = (state.search || '').trim().toLowerCase();
-      return TOPICS.filter(t => {
-        if (state.levels.length > 0 && !state.levels.includes(t.level)) return false;
-        if (state.categories.length > 0 && !state.categories.includes(t.category)) return false;
-        if (!q) return true;
-        const fa = TOPIC_FA[t.id] || {};
-        const hay = [
-          t.title, t.rule, t.tip, t.category, t.level,
-          fa.rule || '', fa.tip || '',
-          ...(t.examples || []).flat()
-        ].join(' ').toLowerCase();
-        return hay.includes(q);
-      });
-    }
-
-    function renderLevelTabs() {
-      const container = document.getElementById('level-tabs');
-      const allActive = state.levels.length === 0;
-      container.innerHTML = LEVELS.map(lvl => {
-        const active = lvl === 'All' ? allActive : state.levels.includes(lvl);
-        const total = lvl === 'All' ? TOPICS.length : TOPICS.filter(t => t.level === lvl).length;
-        const done = lvl === 'All'
-          ? state.completedIds.length
-          : TOPICS.filter(t => t.level === lvl && state.completedIds.includes(t.id)).length;
-        const label = lvl === 'All' ? tr('all') : lvl;
-        return `
-          <button onclick="toggleLevelFilter('${lvl}')" class="shrink-0 px-3 py-1.5 rounded-xl text-xs font-bold border transition-all flex items-center gap-1.5 ${
-            active
-              ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
-              : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-indigo-400'
-          }">
-            <span>${label}</span>
-            <span class="px-1.5 py-0.5 rounded-md text-[10px] ${active ? 'bg-white/20 text-white' : 'bg-slate-200/80 dark:bg-slate-700 text-slate-500 dark:text-slate-300'}">${done}/${total}</span>
-          </button>`;
-      }).join('');
-    }
-
-    function toggleLevelFilter(lvl) {
-      if (lvl === 'All') {
-        state.levels = [];
-      } else {
-        const idx = state.levels.indexOf(lvl);
-        if (idx > -1) state.levels.splice(idx, 1);
-        else state.levels.push(lvl);
-      }
-      saveState();
-      renderLevelTabs();
-      renderTopics();
-    }
-
-    function renderCategoryPills() {
-      const container = document.getElementById('category-pills');
-      const allActive = state.categories.length === 0;
-      container.innerHTML = CATEGORIES.map(cat => {
-        const active = cat === 'All' ? allActive : state.categories.includes(cat);
-        const label = cat === 'All' ? tr('all') : cat;
-        return `
-          <button onclick="toggleCategoryFilter('${cat}')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold border transition-colors ${
-            active
-              ? 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 border-slate-900 dark:border-slate-100'
-              : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-slate-400 dark:hover:border-slate-500'
-          }">${label}</button>`;
-      }).join('');
-    }
-
-    function toggleCategoryFilter(cat) {
-      if (cat === 'All') {
-        state.categories = [];
-      } else {
-        const idx = state.categories.indexOf(cat);
-        if (idx > -1) state.categories.splice(idx, 1);
-        else state.categories.push(cat);
-      }
-      saveState();
-      renderCategoryPills();
-      renderTopics();
+    function getAllExercises() {
+      const mcqItems = QUIZ_BANK.map((q, idx) => ({
+        ...q,
+        type: q.type || 'mcq',
+        expFa: q.expFa || QUIZ_EXP_FA[idx] || ''
+      }));
+      return [...mcqItems, ...EXTRA_EXERCISES];
     }
 
     function handleSearch(val) {
       state.search = val;
-      document.getElementById('clear-search').classList.toggle('hidden', !val);
-      renderTopics();
+      const clearBtn = document.getElementById('clear-search');
+      if (clearBtn) clearBtn.classList.toggle('hidden', !val.trim());
+      renderLearn();
     }
 
     function clearSearch() {
       state.search = '';
-      document.getElementById('search-input').value = '';
-      document.getElementById('clear-search').classList.add('hidden');
-      renderTopics();
+      const inp = document.getElementById('search-input');
+      if (inp) inp.value = '';
+      const clearBtn = document.getElementById('clear-search');
+      if (clearBtn) clearBtn.classList.add('hidden');
+      renderLearn();
     }
 
     function resetFilters() {
-      state.levels = [];
-      state.categories = [];
+      state.level = 'All';
+      state.category = 'All';
       clearSearch();
       saveState();
-      renderLevelTabs();
-      renderCategoryPills();
-      renderTopics();
     }
 
-    function toggleTopic(id) {
-      const idx = state.expandedIds.indexOf(id);
-      if (idx > -1) state.expandedIds.splice(idx, 1);
-      else state.expandedIds.push(id);
-      saveState();
-      renderTopics();
-    }
-
-    function expandCollapseAll(expand) {
-      state.expandedIds = expand ? getFilteredTopics().map(t => t.id) : [];
-      saveState();
-      renderTopics();
-    }
-
-    function toggleComplete(id, event) {
-      if (event) event.stopPropagation();
-      const idx = state.completedIds.indexOf(id);
-      if (idx > -1) {
-        state.completedIds.splice(idx, 1);
-        showToast(tr('toastUndone'));
+    function toggleComplete(id) {
+      if (state.completedIds.has(id)) {
+        state.completedIds.delete(id);
+        showToast(UI_STRINGS.en.toastUndone);
       } else {
-        state.completedIds.push(id);
-        showToast(tr('toastDone'));
+        state.completedIds.add(id);
+        recordActivity();
+        showToast(UI_STRINGS.en.toastDone);
       }
       saveState();
-      renderHeaderStats();
-      renderLevelTabs();
-      renderTopics();
+      renderLearn();
     }
 
-    function renderTopics() {
-      const filtered = getFilteredTopics();
-      const container = document.getElementById('topics-container');
-      const empty = document.getElementById('empty-state');
-      document.getElementById('results-count').textContent = tr('showing', filtered.length);
+    function applyStaticText() {
+      const s = UI_STRINGS.en;
+      document.documentElement.lang = 'en';
+      document.documentElement.dir = 'ltr';
 
-      if (!filtered.length) {
-        container.innerHTML = '';
-        empty.classList.remove('hidden');
-        return;
+      document.getElementById('brand-subtitle').textContent = s.subtitle;
+      document.getElementById('tab-learn-label').textContent = s.tabLearn;
+      document.getElementById('tab-quiz-label').textContent = s.tabQuiz;
+      document.getElementById('search-input').placeholder = s.searchPlaceholder;
+      document.getElementById('legend-label').textContent = s.colorKey;
+      document.getElementById('expand-all-btn').textContent = s.expandAll;
+      document.getElementById('collapse-all-btn').textContent = s.collapseAll;
+      document.getElementById('empty-state-text').textContent = s.emptyState;
+      document.getElementById('reset-filters-btn').textContent = s.resetFilters;
+
+      document.getElementById('quiz-setup-title').textContent = s.quizSetupTitle;
+      document.getElementById('quiz-setup-desc').textContent = s.quizSetupDesc;
+      document.getElementById('quiz-best-label').textContent = s.bestAccuracy;
+      document.getElementById('quiz-level-label').textContent = s.levelLabel;
+      document.getElementById('quiz-cat-label').textContent = s.categoryLabel;
+      document.getElementById('quiz-start-label').textContent = s.startDrill;
+      document.getElementById('quiz-history-title').textContent = s.recentSessions;
+      document.getElementById('quiz-clear-history-btn').textContent = s.clear;
+      document.getElementById('quiz-exit-btn').textContent = s.backToSetup;
+      document.getElementById('quiz-results-title').textContent = s.drillComplete;
+      document.getElementById('retry-wrong-btn').textContent = s.retryWrong;
+      document.getElementById('quiz-new-round-btn').textContent = s.newRound;
+      document.getElementById('quiz-change-filters-btn').textContent = s.changeFilters;
+      document.getElementById('footer-credit').innerHTML = s.footerCredit;
+      document.getElementById('reset-progress-btn').textContent = s.resetProgress;
+    }
+
+    function recordActivity() {
+      const today = new Date().toISOString().slice(0, 10);
+      if (state.streak.lastDate === today) return;
+      const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+      if (state.streak.lastDate === yesterday) {
+        state.streak.count += 1;
+      } else {
+        state.streak.count = 1;
       }
-      empty.classList.add('hidden');
+      state.streak.lastDate = today;
+      saveState();
+      updateHeaderStats();
+    }
 
-      container.innerHTML = filtered.map(t => {
-        const isDone = state.completedIds.includes(t.id);
-        const isOpen = state.expandedIds.includes(t.id);
-        const fa = TOPIC_FA[t.id] || {};
+    function updateHeaderStats() {
+      const total = TOPICS.length;
+      const done = state.completedIds.size;
+      document.getElementById('total-progress-text').textContent = `${done}/${total} ${UI_STRINGS.en.doneSuffix}`;
+      document.getElementById('streak-count').textContent = state.streak.count;
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById('toast');
+      el.textContent = msg;
+      el.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.add('hidden'), 2200);
+    }
+
+    // =========================================================================
+    // 4. VIEW SWITCHING
+    // =========================================================================
+    function switchView(view) {
+      state.view = view;
+      saveState();
+      const learnEl = document.getElementById('view-learn');
+      const quizEl = document.getElementById('view-quiz');
+      const tabLearn = document.getElementById('tab-learn');
+      const tabQuiz = document.getElementById('tab-quiz');
+
+      const activeClasses = ['bg-white', 'dark:bg-slate-900', 'text-indigo-600', 'dark:text-indigo-400', 'shadow-sm'];
+      const inactiveClasses = ['text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-slate-100'];
+
+      if (view === 'learn') {
+        learnEl.classList.remove('hidden');
+        quizEl.classList.add('hidden');
+        tabLearn.classList.add(...activeClasses);
+        tabLearn.classList.remove(...inactiveClasses);
+        tabQuiz.classList.remove(...activeClasses);
+        tabQuiz.classList.add(...inactiveClasses);
+        renderLearn();
+      } else {
+        learnEl.classList.add('hidden');
+        quizEl.classList.remove('hidden');
+        tabQuiz.classList.add(...activeClasses);
+        tabQuiz.classList.remove(...inactiveClasses);
+        tabLearn.classList.remove(...activeClasses);
+        tabLearn.classList.add(...inactiveClasses);
+        renderQuizSetup();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // =========================================================================
+    // 5. LEARN VIEW RENDERING & LOGIC
+    // =========================================================================
+    function getBadgeClass(b) {
+      switch (b) {
+        case 'NOM': return 'badge-nom';
+        case 'AKK': return 'badge-akk';
+        case 'DAT': return 'badge-dat';
+        case 'GEN': return 'badge-gen';
+        case 'V2':  return 'badge-v2';
+        case 'VE':  return 'badge-ve';
+        default:    return 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300';
+      }
+    }
+
+    function getLevelPillClass(lvl) {
+      if (lvl === 'A1') return 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/30';
+      if (lvl === 'A2') return 'bg-sky-500/15 text-sky-600 dark:text-sky-400 border border-sky-500/30';
+      return 'bg-violet-500/15 text-violet-600 dark:text-violet-400 border border-violet-500/30';
+    }
+
+    function renderLevelTabs() {
+      const container = document.getElementById('level-tabs');
+      container.innerHTML = LEVELS.map(lvl => {
+        const subset = lvl === 'All' ? TOPICS : TOPICS.filter(t => t.level === lvl);
+        const doneCount = subset.filter(t => state.completedIds.has(t.id)).length;
+        const isActive = state.level === lvl;
+        const label = lvl === 'All' ? UI_STRINGS.en.all : lvl;
         return `
-          <article class="topic-card bg-white dark:bg-slate-900 rounded-2xl border ${isDone ? 'border-emerald-500/40' : 'border-slate-200 dark:border-slate-800'} shadow-sm overflow-hidden">
-            <div onclick="toggleTopic('${t.id}')" class="p-4 sm:p-5 flex items-start justify-between gap-3 cursor-pointer hover:bg-slate-50/70 dark:hover:bg-slate-800/40 transition-colors">
-              <div class="space-y-2 min-w-0">
-                <div class="flex flex-wrap items-center gap-1.5 de-ltr">
-                  <span class="px-2 py-0.5 rounded-md text-[10px] font-extrabold border ${levelBadgeClass(t.level)}">${t.level}</span>
-                  <span class="px-2 py-0.5 rounded-md text-[10px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">${t.category}</span>
-                  ${(t.badges || []).map(b => `<span class="px-2 py-0.5 rounded-md text-[10px] font-bold ${caseBadgeClass(b)}">${b}</span>`).join('')}
-                </div>
-                <h2 class="text-base sm:text-lg font-bold tracking-tight de-ltr">${t.title}</h2>
-                <p class="text-xs sm:text-sm text-slate-600 dark:text-slate-300 leading-relaxed">${t.rule}</p>
-                ${fa.rule ? `<p class="fa-rtl text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed pt-0.5">${fa.rule}</p>` : ''}
-              </div>
-              <div class="flex items-center gap-2 shrink-0 pt-0.5">
-                <button onclick="toggleComplete('${t.id}', event)" class="px-2.5 py-1.5 rounded-xl text-xs font-bold border transition-colors ${
-                  isDone
-                    ? 'bg-emerald-500/15 text-emerald-700 dark:text-emerald-400 border-emerald-500/30'
-                    : 'bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 border-slate-200 dark:border-slate-700 hover:border-emerald-400'
-                }">${isDone ? '✓ ' + tr('done') : tr('mark')}</button>
-                <svg class="w-5 h-5 text-slate-400 transition-transform ${isOpen ? 'rotate-180' : ''}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
-              </div>
-            </div>
-
-            ${isOpen ? `
-              <div class="px-4 sm:px-5 pb-5 pt-2 border-t border-slate-100 dark:border-slate-800 space-y-4">
-                ${t.table ? `
-                  <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-800 de-ltr">
-                    <table class="w-full text-xs sm:text-sm text-left">
-                      <thead class="bg-slate-50 dark:bg-slate-800/80 text-slate-600 dark:text-slate-300 font-bold">
-                        <tr>${t.table.headers.map(h => `<th class="px-3 py-2 border-b border-slate-200 dark:border-slate-800">${h}</th>`).join('')}</tr>
-                      </thead>
-                      <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
-                        ${t.table.rows.map(r => `<tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/30">${r.map((c, i) => `<td class="px-3 py-2 ${i === 0 ? 'font-semibold text-indigo-600 dark:text-indigo-400' : 'text-slate-700 dark:text-slate-300'}">${c}</td>`).join('')}</tr>`).join('')}
-                      </tbody>
-                    </table>
-                  </div>` : ''}
-
-                ${(t.examples || []).length ? `
-                  <div class="space-y-1.5 de-ltr">
-                    <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${tr('examples')}</h3>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                      ${t.examples.map(([de, en]) => `
-                        <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-slate-800">
-                          <p class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100">${de}</p>
-                          <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-0.5">${en}</p>
-                        </div>`).join('')}
-                    </div>
-                  </div>` : ''}
-
-                ${t.tip ? `
-                  <div class="p-3.5 rounded-xl bg-amber-500/10 border border-amber-500/25 space-y-1">
-                    <p class="text-xs sm:text-sm text-amber-800 dark:text-amber-300"><strong class="font-bold">${tr('quickTip')}</strong> ${t.tip}</p>
-                    ${fa.tip ? `<p class="fa-rtl text-xs sm:text-sm text-amber-700/90 dark:text-amber-300/80 pt-1 border-t border-amber-500/15">${fa.tip}</p>` : ''}
-                  </div>` : ''}
-              </div>` : ''}
-          </article>`;
+          <button onclick="setLevel('${lvl}')"
+            class="px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all flex items-center gap-1.5 border ${
+              isActive
+                ? 'bg-indigo-600 text-white border-indigo-600 shadow-sm'
+                : 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700'
+            }">
+            <span>${label}</span>
+            <span class="text-[11px] px-1.5 py-0.2 rounded-full ${isActive ? 'bg-white/20 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-500 dark:text-slate-400'}">${doneCount}/${subset.length}</span>
+          </button>
+        `;
       }).join('');
     }
 
-    // =========================================================================
-    // 6. QUIZ / DRILL ENGINE (MCQ, Typing, Word Order, Error Spotting)
-    // =========================================================================
-    function getAllQuizItems() {
-      const mcqs = QUIZ_BANK.map((q, idx) => ({
-        ...q,
-        type: 'mcq',
-        expFa: QUIZ_EXP_FA[idx] || ''
-      }));
-      return [...mcqs, ...EXTRA_EXERCISES];
+    function renderCategoryPills() {
+      const container = document.getElementById('category-pills');
+      container.innerHTML = CATEGORIES.map(cat => {
+        const isActive = state.category === cat;
+        const label = cat === 'All' ? UI_STRINGS.en.all : cat;
+        return `
+          <button onclick="setCategory('${cat}')"
+            class="px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap transition-all border ${
+              isActive
+                ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-slate-900 dark:border-white'
+                : 'bg-transparent text-slate-600 dark:text-slate-400 border-slate-200 dark:border-slate-700 hover:border-slate-400 dark:hover:border-slate-500'
+            }">
+            ${label}
+          </button>
+        `;
+      }).join('');
     }
 
-    function getQuizFilteredPool() {
-      return getAllQuizItems().filter(q => {
-        if (quizLevels.length > 0 && !quizLevels.includes(q.level)) return false;
-        if (quizCategories.length > 0 && !quizCategories.includes(q.category)) return false;
-        if (quizTypes.length > 0 && !quizTypes.includes(q.type)) return false;
+    function getFilteredTopics() {
+      const q = state.search.trim().toLowerCase();
+      return TOPICS.filter(t => {
+        if (state.level !== 'All' && t.level !== state.level) return false;
+        if (state.category !== 'All' && t.category !== state.category) return false;
+        if (!q) return true;
+        const tFa = TOPIC_FA[t.id] || {};
+        const haystack = [
+          t.title, t.level, t.category, t.rule, t.tip,
+          tFa.rule || '', tFa.tip || '',
+          t.badges.join(' '),
+          t.table.headers.join(' '),
+          t.table.rows.flat().join(' '),
+          t.examples.flat().join(' ')
+        ].join(' ').toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    function renderLearn() {
+      renderLevelTabs();
+      renderCategoryPills();
+      updateHeaderStats();
+
+      const s = UI_STRINGS.en;
+      const filtered = getFilteredTopics();
+      const container = document.getElementById('topics-container');
+      const emptyEl = document.getElementById('empty-state');
+      document.getElementById('results-count').textContent = s.showing(filtered.length);
+
+      if (filtered.length === 0) {
+        container.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        return;
+      }
+      emptyEl.classList.add('hidden');
+
+      container.innerHTML = filtered.map(topic => {
+        const tFa = TOPIC_FA[topic.id];
+        const ruleEn = topic.rule;
+        const ruleFa = tFa?.rule || '';
+        const tipEn = topic.tip;
+        const tipFa = tFa?.tip || '';
+        const isExpanded = state.expandedIds.has(topic.id) || state.search.trim().length > 0;
+        const isDone = state.completedIds.has(topic.id);
+        return `
+          <article class="topic-card bg-white dark:bg-slate-900 rounded-2xl border ${isDone ? 'border-emerald-500/40 dark:border-emerald-500/35' : 'border-slate-200 dark:border-slate-800'} shadow-sm overflow-hidden">
+            <!-- Card Header (Accordion Toggle) -->
+            <div class="p-4 sm:p-5 flex items-start sm:items-center justify-between gap-3 cursor-pointer select-none" onclick="toggleExpand('${topic.id}')">
+              <div class="space-y-1.5 flex-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-1.5 de-ltr">
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-bold ${getLevelPillClass(topic.level)}">${topic.level}</span>
+                  <span class="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700">${topic.category}</span>
+                  ${topic.badges.map(b => `<span class="px-1.5 py-0.5 rounded-md text-[10px] font-bold ${getBadgeClass(b)}">${b}</span>`).join('')}
+                </div>
+                <h3 class="font-bold text-base sm:text-lg leading-snug de-ltr ${isDone ? 'text-emerald-700 dark:text-emerald-400' : ''}">${topic.title}</h3>
+              </div>
+
+              <div class="flex items-center gap-2 shrink-0" onclick="event.stopPropagation()">
+                <!-- Complete Toggle -->
+                <button onclick="toggleComplete('${topic.id}')" title="${isDone ? s.done : s.mark}"
+                  class="px-2.5 py-1.5 rounded-xl text-xs font-semibold border transition-all flex items-center gap-1 ${
+                    isDone
+                      ? 'bg-emerald-500/15 border-emerald-500/40 text-emerald-700 dark:text-emerald-400'
+                      : 'bg-slate-100 dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 hover:border-emerald-500/50 hover:text-emerald-600 dark:hover:text-emerald-400'
+                  }">
+                  <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span class="hidden sm:inline">${isDone ? s.done : s.mark}</span>
+                </button>
+                <!-- Chevron -->
+                <button onclick="toggleExpand('${topic.id}')" aria-label="Expand or collapse"
+                  class="p-1.5 rounded-lg text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 transition-transform ${isExpanded ? 'rotate-180' : ''}">
+                  <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
+              </div>
+            </div>
+
+            <!-- Collapsible Body -->
+            <div class="${isExpanded ? 'block' : 'hidden'} px-4 sm:px-5 pb-5 pt-1 border-t border-slate-100 dark:border-slate-800/80 space-y-4">
+              <!-- Stacked English + Persian Rule -->
+              <div class="space-y-1.5 pt-2">
+                <p class="text-sm font-medium text-slate-700 dark:text-slate-200 leading-relaxed">${ruleEn}</p>
+                ${ruleFa ? `<p class="fa-rtl text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">${ruleFa}</p>` : ''}
+              </div>
+
+              <!-- Crisp HTML Grammar Table (Always LTR for German paradigms) -->
+              <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700/80 de-ltr">
+                <table class="w-full text-xs sm:text-sm text-left border-collapse">
+                  <thead class="bg-slate-100 dark:bg-slate-800/90 text-slate-600 dark:text-slate-300 font-semibold">
+                    <tr>
+                      ${topic.table.headers.map(h => `<th class="px-3.5 py-2.5 border-b border-slate-200 dark:border-slate-700 whitespace-nowrap">${h}</th>`).join('')}
+                    </tr>
+                  </thead>
+                  <tbody class="divide-y divide-slate-100 dark:divide-slate-800">
+                    ${topic.table.rows.map(row => `
+                      <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/40 transition-colors">
+                        ${row.map((cell, i) => `<td class="px-3.5 py-2 ${i === 0 ? 'font-semibold text-indigo-600 dark:text-indigo-400 whitespace-nowrap' : 'text-slate-700 dark:text-slate-200'}">${cell}</td>`).join('')}
+                      </tr>
+                    `).join('')}
+                  </tbody>
+                </table>
+              </div>
+
+              <!-- Examples (Max 2, compact) -->
+              <div class="bg-slate-50 dark:bg-slate-800/50 rounded-xl p-3.5 space-y-2 border border-slate-100 dark:border-slate-800 de-ltr">
+                <div class="text-[11px] font-bold uppercase tracking-wider text-slate-400">${s.examples}</div>
+                ${topic.examples.map(([de, en]) => `
+                  <div class="flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-0.5 text-sm">
+                    <span class="font-semibold text-slate-900 dark:text-white">${de}</span>
+                    <span class="text-xs text-slate-500 dark:text-slate-400 italic">${en}</span>
+                  </div>
+                `).join('')}
+              </div>
+
+              <!-- Stacked English + Persian Quick Tip Callout -->
+              <div class="flex items-start gap-2.5 text-xs sm:text-sm bg-amber-500/10 text-amber-800 dark:text-amber-300 border border-amber-500/20 rounded-xl p-3">
+                <svg class="w-4 h-4 shrink-0 mt-0.5 text-amber-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a7 7 0 0 0-4 12.7V17a1 1 0 0 0 1 1h6a1 1 0 0 0 1-1v-2.3A7 7 0 0 0 12 2z"/><path d="M9 21h6"/></svg>
+                <div class="space-y-1 flex-1 min-w-0">
+                  <p><strong>${s.quickTip}</strong> ${tipEn}</p>
+                  ${tipFa ? `<p class="fa-rtl text-amber-900/80 dark:text-amber-200/80 leading-relaxed">${tipFa}</p>` : ''}
+                </div>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function setLevel(lvl) {
+      state.level = lvl;
+      saveState();
+      renderLearn();
+    }
+
+    function setCategory(cat) {
+      state.category = cat;
+      saveState();
+      renderLearn();
+    }
+    function toggleExpand(id) {
+      if (state.expandedIds.has(id)) state.expandedIds.delete(id);
+      else state.expandedIds.add(id);
+      saveState();
+      renderLearn();
+    }
+
+    function expandCollapseAll(expand) {
+      const visible = getFilteredTopics();
+      if (expand) visible.forEach(t => state.expandedIds.add(t.id));
+      else visible.forEach(t => state.expandedIds.delete(t.id));
+      saveState();
+      renderLearn();
+    }
+
+    function getFilteredQuizPool() {
+      return getAllExercises().filter(q => {
+        if (state.quizLevel !== 'All' && q.level !== state.quizLevel) return false;
+        if (state.quizCats.size > 0 && !state.quizCats.has(q.category)) return false;
+        if (state.quizTypes.size > 0 && !state.quizTypes.has(q.type)) return false;
         return true;
       });
     }
 
-    function renderQuizSetup() {
-      const btns = document.getElementById('quiz-level-btns');
-      const allLvlActive = quizLevels.length === 0;
-      btns.innerHTML = LEVELS.map(l => {
-        const active = l === 'All' ? allLvlActive : quizLevels.includes(l);
-        const label = l === 'All' ? tr('all') : l;
-        return `
-        <button onclick="setQuizLevel('${l}')" class="py-2 rounded-xl text-xs font-bold border transition-all ${
-          active
-            ? 'bg-indigo-600 text-white border-indigo-600'
-            : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'
-        }">${label}</button>`;
-      }).join('');
-
-      const catContainer = document.getElementById('quiz-category-pills');
-      const allCatActive = quizCategories.length === 0;
-      catContainer.innerHTML = CATEGORIES.map(cat => {
-        const active = cat === 'All' ? allCatActive : quizCategories.includes(cat);
-        const label = cat === 'All' ? tr('all') : cat;
-        return `
-        <button onclick="setQuizCategory('${cat}')" class="px-2.5 py-1 rounded-full text-xs font-medium border transition-colors ${
-          active
-            ? 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 border-slate-900 dark:border-slate-100'
-            : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-slate-400 dark:hover:border-slate-500'
-        }">${label}</button>`;
-      }).join('');
-
-      const typeContainer = document.getElementById('quiz-type-pills');
-      const allTypeActive = quizTypes.length === 0;
-      typeContainer.innerHTML = EXERCISE_TYPES.map(t => {
-        const active = t.id === 'All' ? allTypeActive : quizTypes.includes(t.id);
-        return `
-        <button onclick="setQuizType('${t.id}')" class="px-3 py-1 rounded-full text-xs font-semibold border transition-colors ${
-          active
-            ? 'bg-indigo-600 text-white border-indigo-600'
-            : 'bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-indigo-400'
-        }">${t.label}</button>`;
-      }).join('');
-
-      updateQuizPoolCount();
-      renderQuizOrderToggle();
-
-      // Best accuracy & history
-      const hist = state.quizHistory || [];
-      const best = hist.length ? Math.max(...hist.map(h => Math.round((h.score / h.total) * 100))) + '%' : '—';
-      document.getElementById('quiz-best-stat').textContent = best;
-
-      const histBox = document.getElementById('quiz-history-box');
-      if (hist.length) {
-        histBox.classList.remove('hidden');
-        document.getElementById('quiz-history-list').innerHTML = hist.slice(0, 5).map(h => `
-          <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/50">
-            <span class="text-slate-600 dark:text-slate-300 font-medium">${h.level} • ${h.cat}</span>
-            <span class="font-bold ${h.score / h.total >= 0.7 ? 'text-emerald-600 dark:text-emerald-400' : 'text-amber-600 dark:text-amber-400'}">${h.score}/${h.total} (${Math.round((h.score / h.total) * 100)}%)</span>
-          </div>`).join('');
-      } else {
-        histBox.classList.add('hidden');
-      }
-    }
-
-    function setQuizLevel(lvl) {
-      if (lvl === 'All') {
-        quizLevels = [];
-      } else {
-        const idx = quizLevels.indexOf(lvl);
-        if (idx > -1) quizLevels.splice(idx, 1);
-        else quizLevels.push(lvl);
-      }
-      renderQuizSetup();
-    }
-
-    function setQuizCategory(cat) {
+    function toggleQuizCat(cat) {
       if (cat === 'All') {
-        quizCategories = [];
+        state.quizCats.clear();
       } else {
-        const idx = quizCategories.indexOf(cat);
-        if (idx > -1) quizCategories.splice(idx, 1);
-        else quizCategories.push(cat);
+        if (state.quizCats.has(cat)) state.quizCats.delete(cat);
+        else state.quizCats.add(cat);
       }
       renderQuizSetup();
     }
 
-    function setQuizType(typeId) {
-      if (typeId === 'All') {
-        quizTypes = [];
+    function toggleQuizType(type) {
+      if (type === 'All') {
+        state.quizTypes.clear();
       } else {
-        const idx = quizTypes.indexOf(typeId);
-        if (idx > -1) quizTypes.splice(idx, 1);
-        else quizTypes.push(typeId);
+        if (state.quizTypes.has(type)) state.quizTypes.delete(type);
+        else state.quizTypes.add(type);
       }
       renderQuizSetup();
     }
@@ -3429,40 +3700,120 @@
     function setQuizOrder(order) {
       state.quizOrder = order;
       saveState();
-      renderQuizOrderToggle();
-    }
-
-    function renderQuizOrderToggle() {
-      const isOrdered = state.quizOrder === 'ordered';
-      const orderedBtn = document.getElementById('order-ordered-btn');
-      const shuffleBtn = document.getElementById('order-shuffle-btn');
-      const activeCls = ['bg-white', 'dark:bg-slate-900', 'text-indigo-600', 'dark:text-indigo-400', 'shadow-sm'];
-      const inactiveCls = ['text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-slate-100'];
-
-      activeCls.forEach(c => { orderedBtn.classList.toggle(c, isOrdered); shuffleBtn.classList.toggle(c, !isOrdered); });
-      inactiveCls.forEach(c => { orderedBtn.classList.toggle(c, !isOrdered); shuffleBtn.classList.toggle(c, isOrdered); });
-
-      const startLabel = document.getElementById('quiz-start-label');
-      if (startLabel) startLabel.textContent = isOrdered ? 'Start Drill (A1 → B1)' : 'Start Shuffled Drill';
-    }
-
-    function sortByLevel(arr) {
-      const rank = { A1: 1, A2: 2, B1: 3 };
-      return [...arr].sort((a, b) => (rank[a.level] || 99) - (rank[b.level] || 99));
-    }
-
-    function updateQuizPoolCount() {
-      const count = getQuizFilteredPool().length;
-      document.getElementById('quiz-pool-count').textContent = tr('questionsAvailable', count);
-      const resetBtn = document.getElementById('quiz-reset-filters-btn');
-      if (resetBtn) resetBtn.classList.toggle('hidden', count > 0);
+      renderQuizSetup();
     }
 
     function resetQuizFilters() {
-      quizLevels = [];
-      quizCategories = [];
-      quizTypes = [];
+      state.quizLevel = 'All';
+      state.quizCats.clear();
+      state.quizTypes.clear();
       renderQuizSetup();
+    }
+
+    function renderQuizSetup() {
+      const s = UI_STRINGS.en;
+      document.getElementById('quiz-setup').classList.remove('hidden');
+      document.getElementById('quiz-active').classList.add('hidden');
+      document.getElementById('quiz-results').classList.add('hidden');
+
+      // Level selector
+      document.getElementById('quiz-level-btns').innerHTML = LEVELS.map(lvl => {
+        const active = state.quizLevel === lvl;
+        const label = lvl === 'All' ? s.all : lvl;
+        return `
+          <button onclick="state.quizLevel='${lvl}'; renderQuizSetup();"
+            class="py-2 rounded-xl text-xs font-bold border transition-all ${
+              active
+                ? 'bg-indigo-600 text-white border-indigo-600'
+                : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700'
+            }">${label}</button>
+        `;
+      }).join('');
+
+      // Multi-select Category pills
+      document.getElementById('quiz-category-pills').innerHTML = CATEGORIES.map(cat => {
+        const active = cat === 'All' ? state.quizCats.size === 0 : state.quizCats.has(cat);
+        const label = cat === 'All' ? s.all : cat;
+        return `
+          <button onclick="toggleQuizCat('${cat}')"
+            class="px-2.5 py-1.5 rounded-lg text-xs font-semibold border transition-all ${
+              active
+                ? 'bg-slate-900 dark:bg-white text-white dark:text-slate-900 border-slate-900 dark:border-white'
+                : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700'
+            }">${label}</button>
+        `;
+      }).join('');
+
+      // Multi-select Exercise Type pills
+      const allTypesList = ['All', ...QUIZ_TYPES];
+      const allExercises = getAllExercises();
+      document.getElementById('quiz-type-pills').innerHTML = allTypesList.map(type => {
+        const active = type === 'All' ? state.quizTypes.size === 0 : state.quizTypes.has(type);
+        const count = type === 'All' ? allExercises.length : allExercises.filter(q => q.type === type).length;
+        const label = type === 'All' ? `All (${count})` : `${QUIZ_TYPE_LABELS[type]} (${count})`;
+        return `
+          <button onclick="toggleQuizType('${type}')"
+            class="px-3 py-1.5 rounded-lg text-xs font-semibold border transition-all ${
+              active
+                ? 'bg-indigo-600 text-white border-indigo-600'
+                : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:bg-slate-200 dark:hover:bg-slate-700'
+            }">${label}</button>
+        `;
+      }).join('');
+
+      // Order toggle styling
+      const ordBtn = document.getElementById('order-ordered-btn');
+      const shfBtn = document.getElementById('order-shuffle-btn');
+      const onCls = ['bg-white', 'dark:bg-slate-900', 'text-indigo-600', 'dark:text-indigo-400', 'shadow-sm'];
+      const offCls = ['text-slate-600', 'dark:text-slate-400', 'hover:text-slate-900', 'dark:hover:text-slate-100'];
+      if (state.quizOrder === 'ordered') {
+        ordBtn.classList.add(...onCls); ordBtn.classList.remove(...offCls);
+        shfBtn.classList.remove(...onCls); shfBtn.classList.add(...offCls);
+      } else {
+        shfBtn.classList.add(...onCls); shfBtn.classList.remove(...offCls);
+        ordBtn.classList.remove(...onCls); ordBtn.classList.add(...offCls);
+      }
+
+      // Pool count + empty guard
+      const pool = getFilteredQuizPool();
+      const startBtn = document.getElementById('quiz-start-btn');
+      const resetBtn = document.getElementById('quiz-reset-filters-btn');
+      document.getElementById('quiz-pool-count').textContent = s.questionsAvailable(pool.length);
+      if (pool.length === 0) {
+        startBtn.disabled = true;
+        startBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        resetBtn.classList.remove('hidden');
+      } else {
+        startBtn.disabled = false;
+        startBtn.classList.remove('opacity-50', 'cursor-not-allowed');
+        resetBtn.classList.add('hidden');
+      }
+
+      // Best accuracy
+      if (state.quizHistory.length > 0) {
+        const best = Math.max(...state.quizHistory.map(h => h.pct));
+        document.getElementById('quiz-best-stat').textContent = `${best}%`;
+      } else {
+        document.getElementById('quiz-best-stat').textContent = '—';
+      }
+
+      // History list
+      const histBox = document.getElementById('quiz-history-box');
+      const histList = document.getElementById('quiz-history-list');
+      if (state.quizHistory.length > 0) {
+        histBox.classList.remove('hidden');
+        histList.innerHTML = state.quizHistory.slice(0, 5).map(h => `
+          <div class="flex items-center justify-between px-3 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/60">
+            <span class="font-medium text-slate-600 dark:text-slate-300">${h.label}</span>
+            <div class="flex items-center gap-3">
+              <span class="text-slate-400">${h.date}</span>
+              <span class="font-bold ${h.pct >= 80 ? 'text-emerald-500' : h.pct >= 50 ? 'text-amber-500' : 'text-rose-500'}">${h.score}/${h.total} (${h.pct}%)</span>
+            </div>
+          </div>
+        `).join('');
+      } else {
+        histBox.classList.add('hidden');
+      }
     }
 
     function shuffle(arr) {
@@ -3474,16 +3825,51 @@
       return a;
     }
 
+    const LEVEL_RANK = { A1: 1, A2: 2, B1: 3 };
+    const TYPE_RANK = { mcq: 1, type: 2, order: 3, error: 4 };
+    let orderSelected = [];
+    let orderPool = [];
+
     function startQuiz(retryWrongOnly) {
-      const source = retryWrongOnly && quizWrong.length ? quizWrong : getQuizFilteredPool();
-      if (!source.length) {
-        showToast(tr('toastNoQ'));
+      let pool;
+      if (retryWrongOnly && activeQuiz.wrongQuestions.length > 0) {
+        pool = [...activeQuiz.wrongQuestions];
+      } else {
+        pool = getFilteredQuizPool();
+      }
+      if (pool.length === 0) {
+        showToast(UI_STRINGS.en.toastNoQ);
         return;
       }
-      quizPool = state.quizOrder === 'shuffle' ? shuffle(source) : sortByLevel(source);
-      quizIndex = 0;
-      quizScore = 0;
-      quizWrong = [];
+
+      const ordered = state.quizOrder === 'ordered'
+        ? [...pool].sort((a, b) => (LEVEL_RANK[a.level] - LEVEL_RANK[b.level]) || (TYPE_RANK[a.type] - TYPE_RANK[b.type]))
+        : shuffle(pool);
+
+      activeQuiz = {
+        questions: ordered,
+        index: 0,
+        score: 0,
+        wrongQuestions: [],
+        answered: false
+      };
+
+      saveActiveQuizSession();
+      document.getElementById('quiz-setup').classList.add('hidden');
+      document.getElementById('quiz-results').classList.add('hidden');
+      document.getElementById('quiz-active').classList.remove('hidden');
+      renderQuestion();
+    }
+
+    function resumeSavedQuiz() {
+      if (!state.savedQuiz || !Array.isArray(state.savedQuiz.questions) || state.savedQuiz.questions.length === 0) return;
+      activeQuiz = {
+        questions: state.savedQuiz.questions,
+        index: Math.min(state.savedQuiz.index || 0, state.savedQuiz.questions.length - 1),
+        score: state.savedQuiz.score || 0,
+        wrongQuestions: state.savedQuiz.wrongQuestions || [],
+        answered: false
+      };
       document.getElementById('quiz-setup').classList.add('hidden');
       document.getElementById('quiz-results').classList.add('hidden');
       document.getElementById('quiz-active').classList.remove('hidden');
@@ -3491,230 +3877,282 @@
     }
 
     function renderQuestion() {
-      const q = quizPool[quizIndex];
-      quizAnswered = false;
-      document.getElementById('quiz-q-counter').textContent = tr('qCounter', quizIndex + 1, quizPool.length);
-      document.getElementById('quiz-live-score').textContent = tr('score', quizScore);
-      document.getElementById('quiz-progress-bar').style.width = `${(quizIndex / quizPool.length) * 100}%`;
+      const s = UI_STRINGS.en;
+      const q = activeQuiz.questions[activeQuiz.index];
+      const total = activeQuiz.questions.length;
+      activeQuiz.answered = false;
+
+      document.getElementById('quiz-q-counter').textContent = s.qCounter(activeQuiz.index + 1, total);
+      document.getElementById('quiz-live-score').textContent = s.score(activeQuiz.score);
+      document.getElementById('quiz-progress-bar').style.width = `${(activeQuiz.index / total) * 100}%`;
+
       document.getElementById('quiz-q-badges').innerHTML = `
-        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold border ${levelBadgeClass(q.level)}">${q.level}</span>
+        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold ${getLevelPillClass(q.level)}">${q.level}</span>
         <span class="px-1.5 py-0.5 rounded text-[10px] font-semibold bg-slate-100 dark:bg-slate-800 text-slate-500">${q.category}</span>
-        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-500/15 text-indigo-600 dark:text-indigo-400">${TYPE_LABELS[q.type] || 'MCQ'}</span>`;
+        <span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border border-indigo-500/20">${QUIZ_TYPE_LABELS[q.type] || 'MCQ'}</span>
+      `;
+
       document.getElementById('quiz-q-prompt').textContent = q.prompt;
+      const hintMap = {
+        mcq: s.qHint,
+        type: 'Type the missing German word (umlaut buttons below).',
+        order: 'Tap the words in the correct German word order.',
+        error: 'Tap the one grammatically incorrect word.'
+      };
+      document.getElementById('quiz-q-hint').textContent = hintMap[q.type] || s.qHint;
       document.getElementById('quiz-feedback').classList.add('hidden');
       document.getElementById('quiz-next-btn').classList.add('hidden');
 
       const optsEl = document.getElementById('quiz-options');
 
       if (q.type === 'type') {
-        document.getElementById('quiz-q-hint').textContent = 'Type the missing German word or ending and press Check.';
+        const umlauts = ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'];
         optsEl.innerHTML = `
           <div class="space-y-3">
             <div class="flex gap-2">
-              <input id="type-answer-input" type="text" autocomplete="off" spellcheck="false" placeholder="Type your answer..."
-                onkeydown="if(event.key==='Enter') checkTypedAnswer()"
-                class="flex-1 px-4 py-3 rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-sm font-semibold focus:outline-none focus:ring-2 focus:ring-indigo-500" />
-              <button id="type-check-btn" onclick="checkTypedAnswer()" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition-colors">Check</button>
+              <input id="type-input" type="text" autocomplete="off" autocorrect="off" spellcheck="false"
+                placeholder="Type your answer..."
+                onkeydown="if(event.key==='Enter'){ event.preventDefault(); checkTypedAnswer(); }"
+                class="flex-1 px-4 py-3 rounded-xl bg-slate-50 dark:bg-slate-800/80 border border-slate-300 dark:border-slate-700 text-sm sm:text-base font-medium focus:outline-none focus:ring-2 focus:ring-indigo-500" />
+              <button id="type-submit-btn" onclick="checkTypedAnswer()" class="px-5 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold transition-colors">Check</button>
             </div>
-            <div class="flex flex-wrap items-center gap-1.5">
-              <span class="text-[11px] text-slate-400 mr-1">Insert:</span>
-              ${['ä','ö','ü','ß','Ä','Ö','Ü'].map(ch => `
-                <button type="button" onclick="insertSpecialChar('${ch}')" class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 border border-slate-200 dark:border-slate-700 text-xs font-bold">${ch}</button>
-              `).join('')}
+            <div class="flex flex-wrap gap-1.5">
+              ${umlauts.map(ch => `<button type="button" onclick="insertUmlaut('${ch}')" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-slate-100 dark:bg-slate-800 hover:bg-indigo-500/15 hover:text-indigo-600 dark:hover:text-indigo-400 border border-slate-200 dark:border-slate-700 transition-colors">${ch}</button>`).join('')}
             </div>
-          </div>`;
-        setTimeout(() => document.getElementById('type-answer-input')?.focus(), 50);
+          </div>
+        `;
+        setTimeout(() => document.getElementById('type-input')?.focus(), 50);
       } else if (q.type === 'order') {
-        document.getElementById('quiz-q-hint').textContent = 'Tap the words in the correct German order, then press Check.';
         orderSelected = [];
-        orderShuffled = shuffle(q.words.map((w, i) => ({ w, i })));
+        orderPool = shuffle(q.words.map((w, i) => ({ w, i })));
         renderOrderBuilder();
       } else if (q.type === 'error') {
-        document.getElementById('quiz-q-hint').textContent = 'Tap the single grammatically wrong word in the sentence.';
         optsEl.innerHTML = `
-          <div class="flex flex-wrap gap-2 py-2">
-            ${q.tokens.map((tok, idx) => `
-              <button id="err-tok-${idx}" onclick="selectErrorToken(${idx})" class="px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/70 hover:border-indigo-500 hover:bg-indigo-50/40 dark:hover:bg-indigo-500/10 text-sm sm:text-base font-semibold transition-all">${tok}</button>
+          <div class="flex flex-wrap gap-2 py-1">
+            ${q.tokens.map((tok, i) => `
+              <button id="err-tok-${i}" onclick="selectErrorToken(${i})"
+                class="px-3.5 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 hover:border-indigo-500 hover:bg-indigo-500/5 text-sm sm:text-base font-medium transition-all">
+                ${tok}
+              </button>
             `).join('')}
-          </div>`;
+          </div>
+        `;
       } else {
-        document.getElementById('quiz-q-hint').textContent = tr('qHint');
+        // MCQ
         optsEl.innerHTML = q.options.map((opt, idx) => `
-          <button id="qopt-${idx}" onclick="selectAnswer(${idx})" class="w-full text-left px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 hover:border-indigo-500 hover:bg-indigo-50/40 dark:hover:bg-indigo-500/10 text-sm font-medium transition-all flex items-center gap-3">
-            <span class="w-6 h-6 rounded-lg bg-slate-200 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold flex items-center justify-center shrink-0">${String.fromCharCode(65 + idx)}</span>
+          <button id="qopt-${idx}" onclick="selectAnswer(${idx})"
+            class="w-full text-left px-4 py-3 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/60 hover:border-indigo-500 hover:bg-indigo-500/5 transition-all text-sm sm:text-base font-medium flex items-center gap-3">
+            <span class="w-6 h-6 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 flex items-center justify-center text-xs font-bold text-slate-500 shrink-0">${String.fromCharCode(65 + idx)}</span>
             <span>${opt}</span>
-          </button>`).join('');
+          </button>
+        `).join('');
       }
     }
 
-    function showFeedbackBox(isRight, titleText, q) {
-      const fb = document.getElementById('quiz-feedback');
-      fb.className = `p-4 rounded-xl border text-sm space-y-1.5 ${isRight ? 'bg-emerald-500/10 border-emerald-500/30' : 'bg-rose-500/10 border-rose-500/30'}`;
-      const titleEl = document.getElementById('quiz-feedback-title');
-      titleEl.textContent = titleText;
-      titleEl.className = `font-bold ${isRight ? 'text-emerald-600 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}`;
-      document.getElementById('quiz-feedback-text').textContent = q.exp;
-      const faExpEl = document.getElementById('quiz-feedback-text-fa');
-      if (q.expFa) {
-        faExpEl.textContent = q.expFa;
-        faExpEl.classList.remove('hidden');
+    function showQuizFeedback(isCorrect, q, extraDetail) {
+      const s = UI_STRINGS.en;
+      if (isCorrect) {
+        activeQuiz.score += 1;
+        recordActivity();
       } else {
-        faExpEl.classList.add('hidden');
+        activeQuiz.wrongQuestions.push(q);
       }
-      document.getElementById('quiz-live-score').textContent = tr('score', quizScore);
-      document.getElementById('quiz-next-btn').textContent = quizIndex + 1 === quizPool.length ? tr('seeResults') : tr('next');
-      document.getElementById('quiz-next-btn').classList.remove('hidden');
+      document.getElementById('quiz-live-score').textContent = s.score(activeQuiz.score);
+
+      const fb = document.getElementById('quiz-feedback');
+      const fbTitle = document.getElementById('quiz-feedback-title');
+      const fbText = document.getElementById('quiz-feedback-text');
+      const fbTextFa = document.getElementById('quiz-feedback-text-fa');
+      fb.classList.remove('hidden', 'bg-emerald-500/10', 'border-emerald-500/30', 'bg-rose-500/10', 'border-rose-500/30');
+      if (isCorrect) {
+        fb.classList.add('bg-emerald-500/10', 'border-emerald-500/30');
+        fbTitle.textContent = s.correct;
+        fbTitle.className = 'font-bold text-emerald-700 dark:text-emerald-400';
+      } else {
+        fb.classList.add('bg-rose-500/10', 'border-rose-500/30');
+        fbTitle.textContent = s.notQuite;
+        fbTitle.className = 'font-bold text-rose-700 dark:text-rose-400';
+      }
+      fbText.textContent = extraDetail ? `${extraDetail} ${q.exp}` : q.exp;
+      if (q.expFa) {
+        fbTextFa.textContent = q.expFa;
+        fbTextFa.classList.remove('hidden');
+      } else {
+        fbTextFa.classList.add('hidden');
+      }
+
+      const nextBtn = document.getElementById('quiz-next-btn');
+      nextBtn.textContent = activeQuiz.index + 1 === activeQuiz.questions.length ? s.seeResults : s.next;
+      nextBtn.classList.remove('hidden');
+      saveActiveQuizSession();
     }
 
-    function insertSpecialChar(ch) {
-      const inp = document.getElementById('type-answer-input');
-      if (!inp || inp.disabled) return;
-      inp.value += ch;
+    function selectAnswer(idx) {
+      if (activeQuiz.answered) return;
+      activeQuiz.answered = true;
+      const q = activeQuiz.questions[activeQuiz.index];
+      const isCorrect = idx === q.answer;
+
+      q.options.forEach((_, i) => {
+        const btn = document.getElementById(`qopt-${i}`);
+        btn.disabled = true;
+        btn.classList.remove('hover:border-indigo-500', 'hover:bg-indigo-500/5');
+        if (i === q.answer) {
+          btn.classList.add('border-emerald-500', 'bg-emerald-500/15', 'text-emerald-800', 'dark:text-emerald-300');
+        } else if (i === idx && !isCorrect) {
+          btn.classList.add('border-rose-500', 'bg-rose-500/15', 'text-rose-800', 'dark:text-rose-300');
+        } else {
+          btn.classList.add('opacity-50');
+        }
+      });
+
+      showQuizFeedback(isCorrect, q);
+    }
+
+    function insertUmlaut(ch) {
+      if (activeQuiz.answered) return;
+      const inp = document.getElementById('type-input');
+      if (!inp) return;
+      const start = inp.selectionStart ?? inp.value.length;
+      const end = inp.selectionEnd ?? inp.value.length;
+      inp.value = inp.value.slice(0, start) + ch + inp.value.slice(end);
       inp.focus();
+      inp.setSelectionRange(start + ch.length, start + ch.length);
     }
 
     function checkTypedAnswer() {
-      if (quizAnswered) return;
-      const inp = document.getElementById('type-answer-input');
-      const normalize = (s) => (s || '').trim().replace(/[.,!?;:]+$/g, '').toLowerCase();
-      const val = normalize(inp?.value);
-      if (!val) return;
-      quizAnswered = true;
-      const q = quizPool[quizIndex];
-      const isRight = val === normalize(q.answer);
-      if (isRight) quizScore++;
-      else quizWrong.push(q);
-
+      if (activeQuiz.answered) return;
+      const inp = document.getElementById('type-input');
+      if (!inp) return;
+      const userVal = inp.value.trim();
+      if (!userVal) { inp.focus(); return; }
+      activeQuiz.answered = true;
       inp.disabled = true;
-      document.getElementById('type-check-btn').disabled = true;
-      inp.classList.add(isRight ? 'border-emerald-500' : 'border-rose-500');
-      showFeedbackBox(isRight, isRight ? tr('correct') : `✗ Correct answer: ${q.answer}`, q);
+      const btn = document.getElementById('type-submit-btn');
+      if (btn) btn.disabled = true;
+
+      const q = activeQuiz.questions[activeQuiz.index];
+      const isCorrect = userVal.toLowerCase() === q.answer.toLowerCase();
+      inp.classList.add(isCorrect ? 'border-emerald-500' : 'border-rose-500');
+      showQuizFeedback(isCorrect, q, isCorrect ? '' : `Correct answer: "${q.answer}".`);
     }
 
     function renderOrderBuilder() {
+      const q = activeQuiz.questions[activeQuiz.index];
       const optsEl = document.getElementById('quiz-options');
-      const answerWords = orderSelected.map(idx => orderShuffled[idx]);
-      const isReady = orderSelected.length === orderShuffled.length;
+      const isReady = orderSelected.length === q.words.length;
       optsEl.innerHTML = `
-        <div class="space-y-4">
-          <div class="min-h-[54px] p-3 rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-50/50 dark:bg-slate-800/30 flex flex-wrap gap-2 items-center">
-            ${answerWords.length
-              ? orderSelected.map((sIdx, pos) => `
-                <button onclick="removeOrderWord(${pos})" ${quizAnswered ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-sm font-semibold shadow-sm hover:bg-indigo-700 transition-colors">${orderShuffled[sIdx].w}</button>`).join('')
-              : '<span class="text-xs text-slate-400">Your sentence will appear here...</span>'}
+        <div class="space-y-3">
+          <div class="min-h-[54px] p-3 rounded-xl border-2 border-dashed border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800/40 flex flex-wrap gap-2 items-center">
+            ${orderSelected.length === 0
+              ? '<span class="text-xs text-slate-400">Tap words below to build the sentence...</span>'
+              : orderSelected.map((item, pos) => `<button onclick="unpickOrderWord(${pos})" class="px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-sm font-medium shadow-sm hover:bg-indigo-700 transition-colors">${item.w}</button>`).join('')
+            }
           </div>
           <div class="flex flex-wrap gap-2">
-            ${orderShuffled.map((item, sIdx) => {
-              const used = orderSelected.includes(sIdx);
-              return `<button onclick="addOrderWord(${sIdx})" ${used || quizAnswered ? 'disabled' : ''} class="px-3 py-1.5 rounded-lg border text-sm font-semibold transition-all ${
-                used
-                  ? 'opacity-30 border-slate-200 dark:border-slate-800 bg-slate-100 dark:bg-slate-900 cursor-not-allowed'
-                  : 'border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800 hover:border-indigo-500'
-              }">${item.w}</button>`;
-            }).join('')}
+            ${orderPool.map((item, pos) => `<button onclick="pickOrderWord(${pos})" class="px-3 py-1.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-sm font-medium hover:border-indigo-500 transition-colors">${item.w}</button>`).join('')}
           </div>
-          <div class="flex items-center gap-2">
-            <button onclick="checkOrderAnswer()" ${!isReady || quizAnswered ? 'disabled' : ''} class="px-5 py-2 rounded-xl text-sm font-semibold text-white transition-colors ${!isReady || quizAnswered ? 'bg-slate-400 dark:bg-slate-700 cursor-not-allowed' : 'bg-indigo-600 hover:bg-indigo-700'}">Check Sentence</button>
-            <button onclick="orderSelected=[]; renderOrderBuilder();" ${quizAnswered || !orderSelected.length ? 'disabled' : ''} class="px-3 py-2 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-700 dark:hover:text-slate-200">Clear</button>
+          <div class="flex items-center gap-2 pt-1">
+            <button onclick="checkOrderAnswer()" ${!isReady || activeQuiz.answered ? 'disabled' : ''} class="px-5 py-2 rounded-xl text-sm font-semibold text-white transition-colors ${!isReady || activeQuiz.answered ? 'bg-slate-400 dark:bg-slate-700 cursor-not-allowed' : 'bg-indigo-600 hover:bg-indigo-700'}">Check Sentence</button>
+            <button onclick="resetOrderBuilder()" ${activeQuiz.answered ? 'disabled' : ''} class="px-3 py-2 rounded-xl text-xs font-semibold text-slate-500 hover:text-slate-700 dark:hover:text-slate-200 disabled:opacity-40 disabled:cursor-not-allowed">Clear</button>
           </div>
-        </div>`;
+        </div>
+      `;
     }
 
-    function addOrderWord(sIdx) {
-      if (quizAnswered || orderSelected.includes(sIdx)) return;
-      orderSelected.push(sIdx);
+    function pickOrderWord(pos) {
+      if (activeQuiz.answered) return;
+      const [item] = orderPool.splice(pos, 1);
+      orderSelected.push(item);
       renderOrderBuilder();
     }
 
-    function removeOrderWord(pos) {
-      if (quizAnswered) return;
-      orderSelected.splice(pos, 1);
+    function unpickOrderWord(pos) {
+      if (activeQuiz.answered) return;
+      const [item] = orderSelected.splice(pos, 1);
+      orderPool.push(item);
+      renderOrderBuilder();
+    }
+
+    function resetOrderBuilder() {
+      if (activeQuiz.answered) return;
+      orderPool = [...orderPool, ...orderSelected];
+      orderSelected = [];
       renderOrderBuilder();
     }
 
     function checkOrderAnswer() {
-      if (quizAnswered) return;
-      quizAnswered = true;
-      const q = quizPool[quizIndex];
-      const built = orderSelected.map(sIdx => orderShuffled[sIdx].w).join(' ');
-      const isRight = built === q.answer;
-      if (isRight) quizScore++;
-      else quizWrong.push(q);
+      if (activeQuiz.answered) return;
+      const q = activeQuiz.questions[activeQuiz.index];
+      if (orderSelected.length !== q.words.length) return;
+      activeQuiz.answered = true;
+      const built = orderSelected.map(x => x.w).join(' ');
+      const isCorrect = built === q.answer;
       renderOrderBuilder();
-      showFeedbackBox(isRight, isRight ? tr('correct') : `✗ Correct order: ${q.answer}`, q);
+      showQuizFeedback(isCorrect, q, isCorrect ? '' : `Correct order: "${q.answer}".`);
     }
 
     function selectErrorToken(idx) {
-      if (quizAnswered) return;
-      quizAnswered = true;
-      const q = quizPool[quizIndex];
-      const isRight = idx === q.wrongIndex;
-      if (isRight) quizScore++;
-      else quizWrong.push(q);
+      if (activeQuiz.answered) return;
+      activeQuiz.answered = true;
+      const q = activeQuiz.questions[activeQuiz.index];
+      const isCorrect = idx === q.wrongIndex;
 
       q.tokens.forEach((_, i) => {
         const btn = document.getElementById(`err-tok-${i}`);
         btn.disabled = true;
-        btn.classList.remove('hover:border-indigo-500', 'hover:bg-indigo-50/40', 'dark:hover:bg-indigo-500/10');
+        btn.classList.remove('hover:border-indigo-500', 'hover:bg-indigo-500/5');
         if (i === q.wrongIndex) {
-          btn.classList.add('border-emerald-500', 'bg-emerald-500/15', 'text-emerald-700', 'dark:text-emerald-300', 'line-through');
-        } else if (i === idx && !isRight) {
-          btn.classList.add('border-rose-500', 'bg-rose-500/15', 'text-rose-700', 'dark:text-rose-300');
+          btn.classList.add('border-emerald-500', 'bg-emerald-500/15', 'text-emerald-800', 'dark:text-emerald-300', 'font-bold');
+        } else if (i === idx && !isCorrect) {
+          btn.classList.add('border-rose-500', 'bg-rose-500/15', 'text-rose-800', 'dark:text-rose-300', 'line-through');
+        } else {
+          btn.classList.add('opacity-55');
         }
       });
 
-      showFeedbackBox(isRight, isRight ? `✓ Correct! Fix: ${q.fix}` : `✗ Wrong word was "${q.tokens[q.wrongIndex]}" → Fix: ${q.fix}`, q);
-    }
-
-    function selectAnswer(chosen) {
-      if (quizAnswered) return;
-      quizAnswered = true;
-      const q = quizPool[quizIndex];
-      const isRight = chosen === q.answer;
-      if (isRight) quizScore++;
-      else quizWrong.push(q);
-
-      q.options.forEach((_, idx) => {
-        const btn = document.getElementById(`qopt-${idx}`);
-        btn.disabled = true;
-        btn.classList.remove('hover:border-indigo-500', 'hover:bg-indigo-50/40', 'dark:hover:bg-indigo-500/10');
-        if (idx === q.answer) {
-          btn.classList.add('border-emerald-500', 'bg-emerald-500/15', 'text-emerald-800', 'dark:text-emerald-300');
-        } else if (idx === chosen && !isRight) {
-          btn.classList.add('border-rose-500', 'bg-rose-500/15', 'text-rose-800', 'dark:text-rose-300');
-        }
-      });
-
-      showFeedbackBox(isRight, isRight ? tr('correct') : tr('notQuite'), q);
+      showQuizFeedback(isCorrect, q, `Fix: ${q.fix}.`);
     }
 
     function nextQuestion() {
-      quizIndex++;
-      if (quizIndex >= quizPool.length) finishQuiz();
-      else renderQuestion();
+      if (activeQuiz.index + 1 < activeQuiz.questions.length) {
+        activeQuiz.index += 1;
+        saveActiveQuizSession();
+        renderQuestion();
+      } else {
+        finishQuiz();
+      }
     }
 
     function finishQuiz() {
+      const s = UI_STRINGS.en;
+      const total = activeQuiz.questions.length;
+      const score = activeQuiz.score;
+      const pct = Math.round((score / total) * 100);
+      state.savedQuiz = null;
       document.getElementById('quiz-active').classList.add('hidden');
       document.getElementById('quiz-results').classList.remove('hidden');
-      const pct = Math.round((quizScore / quizPool.length) * 100);
-      document.getElementById('quiz-result-summary').textContent = tr('resultSummary', quizScore, quizPool.length, pct);
-      document.getElementById('retry-wrong-btn').classList.toggle('hidden', quizWrong.length === 0);
+      document.getElementById('quiz-result-summary').textContent = s.resultSummary(score, total, pct);
 
-      const lvlLabel = quizLevels.length ? quizLevels.join(' + ') : 'All';
-      const catLabel = quizCategories.length ? quizCategories.join(', ') : 'All Categories';
+      const retryBtn = document.getElementById('retry-wrong-btn');
+      retryBtn.classList.toggle('hidden', activeQuiz.wrongQuestions.length === 0);
 
-      state.quizHistory = [
-        { level: lvlLabel, cat: catLabel, score: quizScore, total: quizPool.length },
-        ...(state.quizHistory || [])
-      ].slice(0, 10);
+      const catLabel = state.quizCats.size === 0 ? 'All' : (state.quizCats.size === 1 ? [...state.quizCats][0] : `${state.quizCats.size} cats`);
+      const typeLabel = state.quizTypes.size === 0 ? 'All types' : [...state.quizTypes].map(t => QUIZ_TYPE_LABELS[t]).join('+');
+      state.quizHistory.unshift({
+        label: `${state.quizLevel} • ${catLabel} • ${typeLabel}`,
+        score,
+        total,
+        pct,
+        date: new Date().toLocaleDateString(undefined, { month: 'short', day: 'numeric' })
+      });
+      state.quizHistory = state.quizHistory.slice(0, 8);
       saveState();
     }
 
     function exitQuiz() {
-      document.getElementById('quiz-active').classList.add('hidden');
-      document.getElementById('quiz-results').classList.add('hidden');
-      document.getElementById('quiz-setup').classList.remove('hidden');
+      state.savedQuiz = null;
+      saveState();
       renderQuizSetup();
     }
 
@@ -3724,24 +4162,32 @@
       renderQuizSetup();
     }
 
-    // =========================================================================
-    // 7. INITIALIZE
-    // =========================================================================
-    document.addEventListener('keydown', (e) => {
-      if (e.key !== 'Enter') return;
-      const activeView = !document.getElementById('quiz-active').classList.contains('hidden');
-      const nextBtn = document.getElementById('quiz-next-btn');
-      if (activeView && quizAnswered && nextBtn && !nextBtn.classList.contains('hidden')) {
-        e.preventDefault();
-        nextQuestion();
-      }
-    });
+    function resetAllProgress() {
+      state.completedIds.clear();
+      state.quizHistory = [];
+      state.savedQuiz = null;
+      state.streak = { count: 0, lastDate: null };
+      saveState();
+      updateHeaderStats();
+      if (state.view === 'learn') renderLearn();
+      else renderQuizSetup();
+      showToast(UI_STRINGS.en.toastCleared);
+    }
 
+    // =========================================================================
+    // 7. INIT
+    // =========================================================================
     loadState();
-    renderHeaderStats();
-    renderLevelTabs();
-    renderCategoryPills();
-    renderTopics();
+    applyTheme();
+    applyStaticText();
+    if (state.view === 'quiz' && state.savedQuiz) {
+      switchView('quiz');
+      resumeSavedQuiz();
+    } else if (state.view === 'quiz') {
+      switchView('quiz');
+    } else {
+      renderLearn();
+    }
   </script>
 </body>
 </html>
